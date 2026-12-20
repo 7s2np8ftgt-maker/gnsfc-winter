@@ -17,7 +17,7 @@ python3 -m http.server 8000
 | 선택특강 오픈 시각 | 바로 아래 `ELECTIVE_OPEN_AT` |
 | D-day 기준 날짜 | 스크립트의 `PRE_START`, `PRE_END`, `EV_START`, `EV_END` |
 | 시간표 | `#tt-board` 안 날짜별 `<div class="day">` 목록 (1–3일차는 팜플렛, 4일차는 큐시트 5차 기준). 각 `<li>`의 `--s`/`--e`(시작·끝 시각, 소수 시간)가 블록 위치·높이를 정해요. 부가설명은 표 아래 "자세히"(`#tn-1`~`#tn-6`) |
-| 오시는 길 동선 | `#smap` SVG(viewBox 780×1440, `img/map-site.webp` 픽셀 좌표). 위성사진 출처 표기(Esri, Maxar, Earthstar Geographics)는 지우지 마세요. |
+| 오시는 길 동선 | `#smap` SVG(viewBox 780×1053, `img/map-site.webp` 픽셀 좌표). 위성사진 출처 표기(Esri, Maxar, Earthstar Geographics)는 지우지 마세요. |
 | 연락처·계좌 | `#join`, `#contact` 섹션 (문자 버튼 번호는 `data-num` 속성) |
 | 입회원서 | `files/apply-form.xlsx`, `files/apply-form.hwp` 를 같은 이름으로 교체 |
 
