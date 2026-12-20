@@ -262,6 +262,11 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .mini .card{padding:16px 14px}
 .mini .card h3{font-size:16.5px}
 .mini .card p{font-size:14.5px}
+.with-av{display:flex;align-items:center;gap:8px}
+.mini .with-av{flex-direction:column;align-items:flex-start;gap:6px}
+.av{flex:none;width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 1px 4px rgba(44,62,102,.28)}
+.sp-mini .card{text-align:center}
+.sp-mini .card img{display:block;width:88px;height:88px;border-radius:50%;margin:0 auto 10px;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(44,62,102,.25)}
 
 /* ---------- 강사 ---------- */
 .main-sp{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
@@ -280,21 +285,73 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .sp .nm{display:block;font-weight:800;font-size:16px;color:var(--ink)}
 .sp .org{display:block;font-size:13.5px;color:var(--muted)}
 
-/* ---------- 시간표 ---------- */
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 14px}
-.tabs button{font:inherit;cursor:pointer;min-height:56px;border-radius:12px;border:1.5px solid rgba(44,62,102,.25);background:rgba(255,255,255,.7);
-  color:var(--navy);line-height:1.2;padding:6px 2px}
-.tabs button b{display:block;font-size:15px}
-.tabs button span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
-.tabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-.tabs button[aria-selected="true"] span{color:#dbe5f5}
-.tabs button .today{display:inline-block;font-size:11px;background:var(--pink);color:var(--navy);border-radius:4px;padding:0 4px;margin-left:2px}
-.tt{list-style:none;margin:0;padding:0}
-.tt li{display:grid;grid-template-columns:7.3em 1fr;gap:10px;padding:10px 2px;border-bottom:1px dashed var(--line);align-items:baseline}
-.tt li:last-child{border-bottom:0}
-.tt time,.tt .t{font-variant-numeric:tabular-nums;font-weight:700;color:var(--navy);font-size:14.5px;white-space:nowrap}
-.tt .k{font-weight:700}
-.tt .k::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sky);margin-left:6px;vertical-align:middle}
+/* ---------- 시간표: 4일 한 장 (시간 비례 높이) ---------- */
+.tt-card{padding:20px 5px 16px}
+@media (max-width:1023px){#timetable .wrap{padding:0 12px}}
+.board{--hr:52px;--H:50px;--ax:22px;--rows:18;display:grid;grid-template-columns:var(--ax) repeat(4,minmax(0,1fr));gap:0 2px;position:relative}
+.axis{position:relative;height:calc(var(--H) + var(--rows) * var(--hr))}
+.axis span{position:absolute;right:3px;top:calc(var(--H) + (var(--s) - 7) * var(--hr));transform:translateY(-50%);
+  font-size:12px;line-height:1;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.day{min-width:0}
+.day h3{height:var(--H);margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px 8px 0 0;
+  background:rgba(44,62,102,.08);color:var(--navy);line-height:1.15;text-align:center;font-size:13px}
+.day h3 .dn{font-weight:800}
+.day h3 .dd{font-size:12px;font-weight:600;color:var(--muted)}
+.day h3 .today-b{font-style:normal;font-size:12px;font-weight:800;background:var(--pink);color:var(--navy);border-radius:4px;padding:0 4px;margin-top:1px}
+.day ol{list-style:none;margin:0;padding:0;position:relative;height:calc(var(--rows) * var(--hr));
+  background:repeating-linear-gradient(to bottom,rgba(44,62,102,.16) 0 1px,transparent 1px var(--hr))}
+.ev{position:absolute;left:0;right:0;top:calc((var(--s) - 7) * var(--hr) + 1px);height:calc((var(--e) - var(--s)) * var(--hr) - 3px);
+  overflow:hidden;border-radius:6px;padding:3px;background:#fff;border:1px solid #e3dfd3;
+  font-size:12px;line-height:1.18;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;color:var(--ink)}
+.ev .t{display:block;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:-.05em;white-space:nowrap}
+.ev .n{display:block;font-weight:700}
+.ev .n small{font-size:12px;font-weight:500;color:var(--muted)}
+.ev .sub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin-top:2px;color:var(--muted);font-weight:500}
+.ev .sub.x{display:none}
+.ev.k{background:#dfe8f5;border-color:#c3d3ea;border-left:2px solid var(--navy)}
+.ev.meal{background:var(--pink-l);border-color:#eed9db}
+.ev.rest{background:rgba(255,255,255,.55);border-style:dashed;border-color:rgba(44,62,102,.22)}
+.ev.rest .n{font-weight:600;color:var(--muted)}
+.ev .more{position:absolute;inset:0;border-radius:6px}
+.ev .more::after{content:"";position:absolute;right:3px;bottom:3px;width:14px;height:14px;border-radius:50%;
+  background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M7 3.5v7M3.5 7h7' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.ev .more:focus-visible{outline:3px solid var(--navy);outline-offset:1px}
+.day.today h3{background:var(--navy);color:#fff}
+.day.today h3 .dd{color:#dbe5f5}
+.day.today ol{background-color:rgba(233,201,204,.28);box-shadow:inset 0 0 0 2px rgba(44,62,102,.35);border-radius:0 0 6px 6px}
+.now-line{position:absolute;left:-2px;right:-2px;height:2px;background:var(--red);z-index:2;pointer-events:none;
+  top:calc((var(--s) - 7) * var(--hr))}
+.now-line::before{content:"";position:absolute;left:-3px;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.tt-legend{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;margin:12px 0 0;font-size:12.5px;color:var(--muted)}
+.tt-legend .lg::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px;background:#fff;border:1px solid #e3dfd3}
+.tt-legend .lg.k::before{background:#dfe8f5;border-color:#c3d3ea;border-left:3px solid var(--navy)}
+.tt-legend .lg.meal::before{background:var(--pink-l);border-color:#eed9db}
+.tt-legend .lg.rest::before{background:transparent;border:1px dashed rgba(44,62,102,.4)}
+.tt-legend .lg.more-i::before{border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M7 3.5v7M3.5 7h7' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;border-color:var(--navy)}
+.tn-h{margin:18px 6px 8px;font-size:16px}
+.tn{list-style:none;margin:0 6px;padding:0;display:grid;gap:6px}
+.tn li{background:#fff;border:1px solid #ece8de;border-radius:8px;padding:9px 12px;font-size:14.5px;line-height:1.5;scroll-margin-top:calc(var(--nav-h) + 24px);transition:box-shadow .3s,border-color .3s}
+.tn li b{display:block;color:var(--navy);font-size:14px}
+.tn li:target{border-color:var(--navy);box-shadow:0 0 0 3px rgba(143,176,216,.55)}
+@media (min-width:1024px){
+  .wrap.wide{max-width:1000px}
+  .tt-card{padding:26px 22px 20px}
+  .board{--hr:52px;--H:54px;--ax:46px;gap:0 8px}
+  .axis span{font-size:13px;right:8px}
+  .day h3{font-size:16px;flex-direction:row;gap:8px}
+  .day h3 .dd{font-size:14px}
+  .day h3 .today-b{margin:0}
+  .ev{padding:4px 9px;font-size:14px;line-height:1.35;letter-spacing:-.01em}
+  .ev .t{display:inline;font-size:13px;letter-spacing:0;margin-right:4px}
+  .ev .n{display:inline}
+  .ev .n small{font-size:13px}
+  .ev .sub,.ev .sub.x{display:-webkit-box;-webkit-line-clamp:3;font-size:13px;line-height:1.4;margin-top:1px}
+  .ev.k{border-left-width:3px}
+  .ev:has(.more) .sub{padding-right:20px}
+  .ev .more::after{width:18px;height:18px;right:6px;bottom:6px;background-size:18px}
+  .tn{grid-template-columns:1fr 1fr;margin:0}
+  .tn-h{margin-left:0}
+}
 
 /* ---------- 입회 ---------- */
 .fees{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -372,6 +429,49 @@ ul.dots li{margin:0 0 6px}
 .spots li{background:#fff;border:1px solid #e6e1d4;border-radius:10px;padding:10px 12px;font-size:14.5px;line-height:1.45}
 .spots li b{display:block;font-size:13px;color:var(--muted)}
 .spots li span{font-weight:700;color:var(--navy)}
+.place .ent{margin:14px 0 0}
+.smap{margin:0 0 18px}
+.smap-box{position:relative;aspect-ratio:780/1440;border-radius:6px;overflow:hidden;background:#3d4a3a;box-shadow:var(--shadow);border:5px solid #fff}
+.smap-box img,.smap-box svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.smap svg text{font-family:inherit;font-weight:800;paint-order:stroke;stroke:rgba(16,26,46,.88);stroke-width:8px;stroke-linejoin:round;fill:#fff}
+.smap svg .lb-s{font-size:30px}
+.smap svg .lb-l{font-size:36px}
+.smap .r-carc{fill:none;stroke:rgba(16,26,46,.6);stroke-width:20;stroke-linecap:round;stroke-linejoin:round}
+.smap .r-car{fill:none;stroke:#ffcf4a;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.smap .r-walkc{fill:none;stroke:rgba(16,26,46,.7);stroke-width:17;stroke-linecap:round;stroke-dasharray:0 24}
+.smap .r-walk{fill:none;stroke:#fff;stroke-width:10;stroke-linecap:round;stroke-dasharray:0 24}
+.smap .ring{fill:none;stroke:#fff;stroke-width:5;opacity:.75;transform-box:fill-box;transform-origin:center}
+.smap .pinb{fill:var(--red);stroke:#fff;stroke-width:4}
+.smap .ico-bg{fill:#fff;stroke:var(--navy);stroke-width:4}
+.smap .ico{fill:var(--navy)}
+.smap .ico-l{fill:none;stroke:var(--navy);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.smap .bub-bg{fill:#fff}
+.smap svg .bub-t{font-size:28px;fill:var(--navy);stroke:none}
+.smap .dot{fill:#ffcf4a;stroke:rgba(16,26,46,.85);stroke-width:5}
+.smap .mpg{transform-box:fill-box;transform-origin:50% 100%}
+.smap.end .ring{animation:mring 1.8s ease-out infinite}
+.smap.end .mpg{animation:mpin .6s ease-out}
+.smap.anim:not(.end) .ring{opacity:0}
+@keyframes mring{from{transform:scale(1);opacity:.95}to{transform:scale(4);opacity:0}}
+@keyframes mpin{0%{transform:translateY(0)}35%{transform:translateY(-22px)}65%{transform:translateY(0)}82%{transform:translateY(-7px)}100%{transform:translateY(0)}}
+.smap-src{position:absolute;right:0;bottom:0;padding:2px 6px;font-size:11px;line-height:1.4;color:#fff;background:rgba(16,26,46,.62);border-top-left-radius:6px}
+.smap-replay{position:absolute;top:10px;right:10px;min-height:44px;padding:0 14px;border-radius:999px;border:0;background:rgba(255,255,255,.94);color:var(--navy);
+  font:inherit;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.smap-replay:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.msteps{list-style:none;counter-reset:ms;margin:12px 0 0;padding:0;display:grid;gap:6px}
+.msteps li{counter-increment:ms;display:flex;align-items:center;gap:10px;background:var(--ivory);border-radius:8px;padding:9px 12px;font-size:15px;font-weight:700;color:var(--navy);
+  box-shadow:var(--shadow);transition:background .3s,color .3s,opacity .3s}
+.msteps li::before{content:counter(ms);flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--sky-l);color:var(--navy);font-size:14px;font-weight:800}
+.smap.anim .msteps li{opacity:.55}
+.smap.anim .msteps li.on{opacity:1;background:var(--navy);color:#fff}
+.smap.anim .msteps li.on::before{background:var(--pink)}
+.smap.anim .msteps li.done{opacity:1}
+@media (prefers-reduced-motion:reduce){.smap .ring,.smap .mpg{animation:none!important}.msteps li{transition:none}}
+@media (min-width:1024px){
+  .map-grid{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:28px;align-items:start}
+  .map-grid .place{margin:0;position:sticky;top:calc(var(--nav-h) + 20px)}
+  .smap{margin:0}
+}
 
 /* ---------- 기도제목 ---------- */
 .pray .card{padding-top:26px}
@@ -513,7 +613,7 @@ footer p{margin:0}
       <article class="card rv">
         <span class="when">1일차 14:00</span>
         <h3>개회 경건회</h3>
-        <p class="who">말씀: 성인수 목사 (경남지방 SFC 지도위원장)</p>
+        <p class="who with-av"><img class="av" src="img/sp/sung-is.webp" width="240" height="240" alt="" loading="lazy"><span>말씀: 성인수 목사 (경남지방 SFC 지도위원장)</span></p>
       </article>
       <article class="card tilt-r rv">
         <span class="tape t3" aria-hidden="true"></span>
@@ -565,7 +665,7 @@ footer p{margin:0}
         <article class="card tilt-r rv"><span class="when">매일</span><h3>조별 모임</h3></article>
         <article class="card tilt-l rv"><span class="when">3일차 저녁</span><h3>교회별 모임</h3><p class="muted">저녁 경건회 이후 약 1시간 15분</p></article>
         <article class="card tilt-l rv"><span class="when">2일차 밤</span><h3>정기대회</h3><p class="muted">교회 대표 운동원</p></article>
-        <article class="card tilt-r rv"><span class="when">4일차 11:00</span><h3>폐회 경건회</h3><p class="muted">말씀: 장민석 목사 (경남창원지부 SFC 책임간사)</p></article>
+        <article class="card tilt-r rv"><span class="when">4일차 11:00</span><h3>폐회 경건회</h3><p class="muted with-av"><img class="av" src="img/sp/jang-ms.webp" width="240" height="240" alt="" loading="lazy"><span>말씀: 장민석 목사 (경남창원지부 SFC 책임간사)</span></p></article>
       </div>
     </div>
   </div>
@@ -587,9 +687,9 @@ footer p{margin:0}
         </div>
       </div>
     </article>
-    <div class="mini">
-      <article class="card tilt-l rv"><span class="when">개회 경건회</span><h3>성인수 목사</h3><p class="muted">경남지방 SFC 지도위원장</p></article>
-      <article class="card tilt-r rv"><span class="when">폐회 경건회</span><h3>장민석 목사</h3><p class="muted">경남창원지부 SFC 책임간사</p></article>
+    <div class="mini sp-mini">
+      <article class="card tilt-l rv"><img src="img/sp/sung-is.webp" width="240" height="240" alt="성인수 목사 사진" loading="lazy"><span class="when">개회 경건회</span><h3>성인수 목사</h3><p class="muted">경남지방 SFC 지도위원장</p></article>
+      <article class="card tilt-r rv"><img src="img/sp/jang-ms.webp" width="240" height="240" alt="장민석 목사 사진" loading="lazy"><span class="when">폐회 경건회</span><h3>장민석 목사</h3><p class="muted">경남창원지부 SFC 책임간사</p></article>
     </div>
 
     <h3 class="sp-group">전체특강 <span class="muted small">종교개혁과 교회</span></h3>
@@ -618,60 +718,71 @@ footer p{margin:0}
 
 <!-- ================= 6. 시간표 ================= -->
 <section class="sec" id="timetable" aria-labelledby="timetable-h">
-  <div class="wrap">
+  <div class="wrap wide">
     <div class="sec-head"><h2 id="timetable-h"><img class="lbl time" src="img/label-time.webp" width="587" height="117" alt="시간표 (Time Table)" loading="lazy"></h2></div>
-    <div class="card paper rv">
+    <div class="card paper tt-card rv">
       <span class="tape" aria-hidden="true"></span>
-      <div class="tabs" role="tablist" aria-label="대회 일자">
-        <button type="button" role="tab" id="tab-1" aria-controls="day-1" aria-selected="true" data-date="2027-01-27"><b>1일차</b><span>1.27(수)</span></button>
-        <button type="button" role="tab" id="tab-2" aria-controls="day-2" aria-selected="false" tabindex="-1" data-date="2027-01-28"><b>2일차</b><span>1.28(목)</span></button>
-        <button type="button" role="tab" id="tab-3" aria-controls="day-3" aria-selected="false" tabindex="-1" data-date="2027-01-29"><b>3일차</b><span>1.29(금)</span></button>
-        <button type="button" role="tab" id="tab-4" aria-controls="day-4" aria-selected="false" tabindex="-1" data-date="2027-01-30"><b>4일차</b><span>1.30(토)</span></button>
+      <div class="board" id="tt-board">
+        <div class="axis" aria-hidden="true"><span style="--s:7">07</span><span style="--s:8">08</span><span style="--s:9">09</span><span style="--s:10">10</span><span style="--s:11">11</span><span style="--s:12">12</span><span style="--s:13">13</span><span style="--s:14">14</span><span style="--s:15">15</span><span style="--s:16">16</span><span style="--s:17">17</span><span style="--s:18">18</span><span style="--s:19">19</span><span style="--s:20">20</span><span style="--s:21">21</span><span style="--s:22">22</span><span style="--s:23">23</span><span style="--s:24">00</span></div>
+        <div class="day" data-date="2027-01-27">
+          <h3><span class="dn">1일차</span> <span class="dd">1.27 수</span></h3>
+          <ol>
+            <li class="ev k" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">입회</span></li>
+            <li class="ev k" style="--s:14;--e:16"><span class="t">14:00–16:00</span> <span class="n">오프닝 세레머니(개회 경건회)</span> <span class="sub x" aria-hidden="true">말씀 성인수 목사</span><a class="more" href="#tn-1"><span class="sr-only">오프닝 세레머니(개회 경건회) 자세히</span></a></li>
+            <li class="ev" style="--s:16;--e:17"><span class="t">16:00–17:00</span> <span class="n">조별 모임</span></li>
+            <li class="ev meal" style="--s:17;--e:19"><span class="t">17:00–19:00</span> <span class="n">저녁 식사</span></li>
+            <li class="ev k" style="--s:19;--e:23"><span class="t">19:00–23:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">말씀 우병훈 목사 · 찬양 브라가 찬양팀</span><a class="more" href="#tn-2"><span class="sr-only">저녁 경건회 자세히</span></a></li>
+            <li class="ev rest" style="--s:23;--e:24"><span class="t">23:00</span> <span class="n">세면 및 취침</span></li>
+          </ol>
+        </div>
+        <div class="day" data-date="2027-01-28">
+          <h3><span class="dn">2일차</span> <span class="dd">1.28 목</span></h3>
+          <ol>
+            <li class="ev rest" style="--s:7;--e:8"><span class="t">07:00–08:00</span> <span class="n">기상 및 세면</span></li>
+            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span></li>
+            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">전체특강</span> <span class="sub x" aria-hidden="true">종교개혁과 교회 · 학년별 3반</span><a class="more" href="#tn-3"><span class="sr-only">전체특강 자세히</span></a></li>
+            <li class="ev meal" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">점심 식사</span></li>
+            <li class="ev k" style="--s:14;--e:17"><span class="t">14:00–17:00</span> <span class="n">오후 PG</span> <span class="sub x" aria-hidden="true">“흩어진 각 사람”</span><a class="more" href="#tn-3"><span class="sr-only">오후 PG 자세히</span></a></li>
+            <li class="ev meal" style="--s:17;--e:19"><span class="t">17:00–19:00</span> <span class="n">저녁 식사</span></li>
+            <li class="ev k" style="--s:19;--e:23"><span class="t">19:00–23:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">말씀 우병훈 목사 · 찬양 브라가 찬양팀</span><a class="more" href="#tn-2"><span class="sr-only">저녁 경건회 자세히</span></a></li>
+            <li class="ev" style="--s:23;--e:24"><span class="t">23:00</span> <span class="n">정기대회</span> <span class="sub x" aria-hidden="true">교회 대표 운동원</span><a class="more" href="#tn-4"><span class="sr-only">정기대회 자세히</span></a></li>
+            <li class="ev rest" style="--s:24;--e:25"><span class="t">00:00</span> <span class="n">세면 및 취침</span></li>
+          </ol>
+        </div>
+        <div class="day" data-date="2027-01-29">
+          <h3><span class="dn">3일차</span> <span class="dd">1.29 금</span></h3>
+          <ol>
+            <li class="ev rest" style="--s:7;--e:8"><span class="t">07:00–08:00</span> <span class="n">기상 및 세면</span></li>
+            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span></li>
+            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">선택특강</span> <span class="sub x" aria-hidden="true">8개 주제 중 1개</span><a class="more" href="#tn-3"><span class="sr-only">선택특강 자세히</span></a></li>
+            <li class="ev meal" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">점심 식사</span></li>
+            <li class="ev k" style="--s:14;--e:16"><span class="t">14:00–16:00</span> <span class="n">오후 PG</span> <span class="sub x" aria-hidden="true">“하나로 지어져 가는 성전”</span><a class="more" href="#tn-3"><span class="sr-only">오후 PG 자세히</span></a></li>
+            <li class="ev meal" style="--s:16;--e:18"><span class="t">16:00–18:00</span> <span class="n">저녁 식사</span></li>
+            <li class="ev k" style="--s:18;--e:22"><span class="t">18:00–22:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">말씀 우병훈 목사 · 교회별 기도회와 셀러브레이션</span><a class="more" href="#tn-2"><span class="sr-only">저녁 경건회 자세히</span></a></li>
+            <li class="ev" style="--s:22;--e:23.25"><span class="t">22:00–</span> <span class="n">교회별 모임 <small>(약 1시간 15분)</small></span><a class="more" href="#tn-5"><span class="sr-only">교회별 모임 자세히</span></a></li>
+            <li class="ev rest" style="--s:23.25;--e:24.25"><span class="t">23:00 이후</span> <span class="n">세면 및 취침</span></li>
+          </ol>
+        </div>
+        <div class="day" data-date="2027-01-30">
+          <h3><span class="dn">4일차</span> <span class="dd">1.30 토</span></h3>
+          <ol>
+            <li class="ev rest" style="--s:7.5;--e:8.667"><span class="t">07:30–08:40</span> <span class="n">기상 및 세면 · 짐싸기</span></li>
+            <li class="ev" style="--s:9;--e:10"><span class="t">09:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span></li>
+            <li class="ev k" style="--s:11;--e:12.833"><span class="t">11:00–12:50</span> <span class="n">폐회 경건회</span> <span class="sub">찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</span><a class="more" href="#tn-6"><span class="sr-only">폐회 경건회 자세히</span></a></li>
+            <li class="ev" style="--s:12.833;--e:13.833"><span class="t">12:50 이후</span> <span class="n">귀가 <small>(폐회 후 집으로)</small></span></li>
+          </ol>
+        </div>
       </div>
-      <div role="tabpanel" id="day-1" aria-labelledby="tab-1" tabindex="0">
-        <ol class="tt">
-          <li><span class="t">12:00–14:00</span><span class="k">입회</span></li>
-          <li><span class="t">14:00–16:00</span><span class="k">오프닝 세레머니(개회 경건회)</span></li>
-          <li><span class="t">16:00–17:00</span><span>조별 모임</span></li>
-          <li><span class="t">17:00–19:00</span><span>저녁 식사</span></li>
-          <li><span class="t">19:00–23:00</span><span class="k">저녁 경건회</span></li>
-          <li><span class="t">23:00</span><span>세면 및 취침</span></li>
-        </ol>
-      </div>
-      <div role="tabpanel" id="day-2" aria-labelledby="tab-2" tabindex="0" hidden>
-        <ol class="tt">
-          <li><span class="t">07:00–08:00</span><span>기상 및 세면</span></li>
-          <li><span class="t">08:00–10:00</span><span>조별 모임 · 아침 식사</span></li>
-          <li><span class="t">10:00–12:00</span><span class="k">전체특강</span></li>
-          <li><span class="t">12:00–14:00</span><span>점심 식사</span></li>
-          <li><span class="t">14:00–17:00</span><span class="k">오후 PG</span></li>
-          <li><span class="t">17:00–19:00</span><span>저녁 식사</span></li>
-          <li><span class="t">19:00–23:00</span><span class="k">저녁 경건회</span></li>
-          <li><span class="t">23:00</span><span>정기대회</span></li>
-          <li><span class="t">00:00</span><span>세면 및 취침</span></li>
-        </ol>
-      </div>
-      <div role="tabpanel" id="day-3" aria-labelledby="tab-3" tabindex="0" hidden>
-        <ol class="tt">
-          <li><span class="t">07:00–08:00</span><span>기상 및 세면</span></li>
-          <li><span class="t">08:00–10:00</span><span>조별 모임 · 아침 식사</span></li>
-          <li><span class="t">10:00–12:00</span><span class="k">선택특강</span></li>
-          <li><span class="t">12:00–14:00</span><span>점심 식사</span></li>
-          <li><span class="t">14:00–16:00</span><span class="k">오후 PG</span></li>
-          <li><span class="t">16:00–18:00</span><span>저녁 식사</span></li>
-          <li><span class="t">18:00–22:00</span><span class="k">저녁 경건회</span></li>
-          <li><span class="t">22:00–</span><span>교회별 모임 <span class="muted small">(약 1시간 15분)</span></span></li>
-          <li><span class="t">23:00 이후</span><span>세면 및 취침</span></li>
-        </ol>
-      </div>
-      <div role="tabpanel" id="day-4" aria-labelledby="tab-4" tabindex="0" hidden>
-        <ol class="tt">
-          <li><span class="t">07:30–08:40</span><span>기상 및 세면 · 짐싸기</span></li>
-          <li><span class="t">09:00–10:00</span><span>조별 모임 · 아침 식사</span></li>
-          <li><span class="t">11:00–12:50</span><span><span class="k">폐회 경건회</span><span class="muted small" style="display:block;line-height:1.5;margin-top:2px">찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</span></span></li>
-          <li><span class="t">12:50 이후</span><span>귀가 <span class="muted small">(폐회 후 집으로)</span></span></li>
-        </ol>
-      </div>
+      <p class="tt-legend" aria-hidden="true"><span class="lg k">주요 순서</span><span class="lg meal">식사</span><span class="lg rest">세면·취침</span><span class="lg more-i">눌러서 자세히</span></p>
+      <h3 class="tn-h">자세히</h3>
+      <ul class="tn">
+        <li id="tn-1"><b>1일차 14:00–16:00 · 오프닝 세레머니(개회 경건회)</b>말씀: 성인수 목사 (경남지방 SFC 지도위원장)</li>
+        <li id="tn-2"><b>1–3일차 저녁 경건회</b>주강사 우병훈 목사의 말씀, 브라가 찬양팀 찬양, 기도회. 3일차는 교회별 기도회와 셀러브레이션.</li>
+        <li id="tn-3"><b>2일차 전체특강 · 3일차 선택특강 · 2·3일차 오후 PG</b>반·주제·강사와 PG 내용은 <a href="#program">프로그램 안내</a>에 있어요.</li>
+        <li id="tn-4"><b>2일차 23:00 · 정기대회</b>교회 대표 운동원</li>
+        <li id="tn-5"><b>3일차 22:00– · 교회별 모임</b>저녁 경건회 이후 약 1시간 15분</li>
+        <li id="tn-6"><b>4일차 11:00–12:50 · 폐회 경건회</b>찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</li>
+      </ul>
     </div>
     <p class="foot">현장 사정에 따라 시간이 조금 바뀔 수 있어요.</p>
   </div>
@@ -868,8 +979,9 @@ footer p{margin:0}
 
 <!-- ================= 9. 오시는 길 ================= -->
 <section class="sec" id="map" aria-labelledby="map-h">
-  <div class="wrap">
+  <div class="wrap wide">
     <div class="sec-head"><h2 class="strip" id="map-h">오시는 길</h2></div>
+    <div class="map-grid">
     <article class="card paper place rv">
       <span class="tape t2" aria-hidden="true"></span>
       <p class="nm">고신대학교 영도캠퍼스</p>
@@ -885,7 +997,51 @@ footer p{margin:0}
         <li><b>본부</b><span>예음관 201 강의실</span></li>
         <li><b>주차</b><span>대운동장</span></li>
       </ul>
+      <p class="callout ent">1월 27일(수) 12:00–14:00 로뎀관 2층 휴게실에서 입회해요.</p>
     </article>
+    <figure class="smap rv" id="smap" aria-label="캠퍼스 위성사진 위 동선 안내: 차로 캠퍼스 동쪽 도로를 따라 내려와 3번 입구 부근에서 운동장 옆 도로로 진입해요. 대운동장 남동쪽 주차장에 차를 세우고 내린 뒤, 운동장 남쪽에서 서쪽 길을 따라 남쪽으로 걸어 내려가면 로뎀관이 나와요. 로뎀관 2층에서 입회해요.">
+      <div class="smap-box">
+        <img src="img/map-site.webp" width="780" height="1440" alt="" loading="lazy" decoding="async">
+        <svg viewBox="0 0 780 1440" aria-hidden="true" focusable="false">
+          <defs>
+            <mask id="mwalk-m" maskUnits="userSpaceOnUse" x="0" y="0" width="780" height="1440"><path id="mwalk-mp" d="M470 500 C458 513 425 558 400 580 C375 602 347 613 320 630 C293 647 266 662 240 680 C214 698 186 710 165 740 C144 770 124 810 115 860 C106 910 106 987 108 1040 C110 1093 115 1142 125 1180 C135 1218 162 1255 170 1270" fill="none" stroke="#fff" stroke-width="44" stroke-linecap="round"/></mask>
+          </defs>
+          <rect width="780" height="1440" fill="#0b1830" opacity=".2"/>
+          <text class="lb-l" x="370" y="282" text-anchor="middle">대운동장</text>
+          <path class="r-carc" id="mcar-c" d="M625 20 C623 27 619 33 615 60 C611 87 606 127 602 180 C598 233 596 328 594 380 C592 432 596 461 592 490 C588 519 582 548 570 555 C558 562 537 544 520 535 C503 526 478 506 470 500"/>
+          <path class="r-car" id="mcar" d="M625 20 C623 27 619 33 615 60 C611 87 606 127 602 180 C598 233 596 328 594 380 C592 432 596 461 592 490 C588 519 582 548 570 555 C558 562 537 544 520 535 C503 526 478 506 470 500"/>
+          <g mask="url(#mwalk-m)"><path class="r-walkc" d="M470 500 C458 513 425 558 400 580 C375 602 347 613 320 630 C293 647 266 662 240 680 C214 698 186 710 165 740 C144 770 124 810 115 860 C106 910 106 987 108 1040 C110 1093 115 1142 125 1180 C135 1218 162 1255 170 1270"/><path class="r-walk" id="mwalk" d="M470 500 C458 513 425 558 400 580 C375 602 347 613 320 630 C293 647 266 662 240 680 C214 698 186 710 165 740 C144 770 124 810 115 860 C106 910 106 987 108 1040 C110 1093 115 1142 125 1180 C135 1218 162 1255 170 1270"/></g>
+          <circle class="dot" cx="602" cy="180" r="11"/>
+          <text class="lb-s" x="578" y="191" text-anchor="end">진입</text>
+          <text class="lb-s" x="438" y="482" text-anchor="end">대운동장 주차</text>
+          <g id="mpin" transform="translate(240 1300)">
+            <circle class="ring" r="18"/>
+            <g class="mpg"><path class="pinb" d="M0 0C-5-12-24-24-24-44a24 24 0 1 1 48 0C24-24 5-12 0 0Z"/><circle cy="-44" r="9" fill="#fff"/></g>
+          </g>
+          <text class="lb-s" x="282" y="1318">로뎀관 2층 · 입회</text>
+          <g id="mbub" transform="translate(470 500)"><g class="bub-in">
+            <rect class="bub-bg" x="-44" y="-100" width="88" height="46" rx="14"/><path class="bub-bg" d="M-9-55 0-40 9-55Z"/>
+            <text class="bub-t" x="0" y="-67" text-anchor="middle">하차</text>
+          </g></g>
+          <g id="mcar-i" transform="translate(470 500)">
+            <circle class="ico-bg" r="25"/>
+            <path class="ico" d="M-15 6v-8l5-9h20l5 9v8z"/><circle class="ico-bg" cx="-8" cy="7" r="4.5" style="stroke-width:3"/><circle class="ico-bg" cx="8" cy="7" r="4.5" style="stroke-width:3"/>
+          </g>
+          <g id="mman-i" transform="translate(170 1270)">
+            <circle class="ico-bg" r="23" style="stroke:var(--red)"/>
+            <circle class="ico" cx="0" cy="-10" r="4.5"/><path class="ico-l" d="M0-4V6M0 6l-6 9M0 6l6 9M-7 0h14"/>
+          </g>
+        </svg>
+        <small class="smap-src">위성사진: Esri, Maxar, Earthstar Geographics</small>
+        <button type="button" class="smap-replay" hidden>다시 보기</button>
+      </div>
+      <ol class="msteps">
+        <li>운동장 옆 도로로 진입</li>
+        <li>대운동장 주차 후 하차</li>
+        <li>걸어서 로뎀관 2층 입회</li>
+      </ol>
+    </figure>
+    </div>
   </div>
 </section>
 
@@ -1138,33 +1294,81 @@ var ELECTIVE_OPEN_AT = Date.parse("2027-01-25T08:00:00+09:00"); // 선택특강 
   $('#h-copy').addEventListener('click', function(){ copy(fileName(), '파일 이름을 복사했어요'); });
   updateHelper();
 
-  /* ---------- 시간표 탭 ---------- */
-  var tabs = $$('[role="tab"]');
-  function select(tab, focus){
-    tabs.forEach(function(t){
-      var on = t === tab;
-      t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  /* ---------- 시간표: 오늘 열 강조 + 현재 시각 선 ---------- */
+  (function(){
+    var ms = now() + 9 * 36e5;                       // KST 벽시계
+    var h = (ms % 864e5) / 36e5, day = Math.floor(ms / 864e5);
+    if (h < 1){ day -= 1; h += 24; }                  // 00:00–01:00은 전날 일정(취침)에 붙임
+    $$('#tt-board .day').forEach(function(col){
+      var p = col.getAttribute('data-date').split('-');
+      var dn = dayNum(+p[0], +p[1], +p[2]);
+      if (dn === T){
+        col.classList.add('today');
+        col.querySelector('h3').insertAdjacentHTML('beforeend', ' <em class="today-b">오늘</em>');
+      }
+      if (dn === day && h >= 7 && h < 25){
+        var line = document.createElement('li');
+        line.className = 'now-line'; line.setAttribute('aria-hidden', 'true');
+        line.style.setProperty('--s', h.toFixed(3));
+        col.querySelector('ol').appendChild(line);
+      }
     });
-    if (focus) tab.focus();
-  }
-  tabs.forEach(function(t, i){
-    t.addEventListener('click', function(){ select(t); });
-    t.addEventListener('keydown', function(e){
-      var j = null;
-      if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
-      else if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
-      else if (e.key === 'Home') j = 0;
-      else if (e.key === 'End') j = tabs.length - 1;
-      if (j !== null){ e.preventDefault(); select(tabs[j], true); }
-    });
-    var p = t.getAttribute('data-date').split('-');
-    if (dayNum(+p[0], +p[1], +p[2]) === T){
-      t.querySelector('span').insertAdjacentHTML('beforeend', ' <em class="today">오늘</em>');
-      select(t);
+  })();
+
+  /* ---------- 오시는 길: 동선 애니메이션 ---------- */
+  (function(){
+    var fig = $('#smap'); if (!fig) return;
+    var car = $('#mcar'), carC = $('#mcar-c'), walk = $('#mwalk'), wm = $('#mwalk-mp');
+    var carI = $('#mcar-i'), manI = $('#mman-i'), bub = $('#smap .bub-in'), steps = $$('#smap .msteps li');
+    var btn = $('#smap .smap-replay');
+    if (reduce || !car.getTotalLength || !('requestAnimationFrame' in window)) return;  // 완성 그림 그대로
+    var LC = car.getTotalLength(), LW = walk.getTotalLength();
+    function cl(x){ return x < 0 ? 0 : x > 1 ? 1 : x; }
+    function ease(x){ return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+    function back(x){ var c = 1.70158; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); }
+    function at(g, p){ g.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ' ' + p.y.toFixed(1) + ')'); }
+    [car, carC].forEach(function(e){ e.style.strokeDasharray = LC + ' ' + LC; });
+    wm.style.strokeDasharray = LW + ' ' + LW;
+    // 타임라인(ms): 차 300–3900 · 말풍선 3900 · 사람 4300 · 걷기 4500–6900 · 핀 6900
+    var C0 = 300, C1 = 3900, M0 = 4300, W0 = 4500, W1 = 6900, END = 6900;
+    function frame(t){
+      var pc = ease(cl((t - C0) / (C1 - C0)));
+      car.style.strokeDashoffset = carC.style.strokeDashoffset = LC * (1 - pc);
+      at(carI, car.getPointAtLength(LC * pc));
+      var pb = cl((t - C1) / 350);
+      bub.setAttribute('transform', 'scale(' + (pb ? back(pb) : 0).toFixed(3) + ')');
+      var pm = cl((t - M0) / 300), pw = cl((t - W0) / (W1 - W0));
+      pw = pw * pw * (3 - 2 * pw);
+      manI.style.opacity = pm;
+      at(manI, walk.getPointAtLength(LW * pw));
+      manI.setAttribute('transform', manI.getAttribute('transform') + ' scale(' + (pm ? back(pm) : 0).toFixed(3) + ')');
+      wm.style.strokeDashoffset = LW * (1 - pw);
+      var k = t < C1 ? 0 : t < W0 ? 1 : 2;
+      steps.forEach(function(li, i){ li.classList.toggle('on', i === k); li.classList.toggle('done', i < k); });
+      fig.classList.toggle('end', t >= END);
     }
-  });
+    var raf = 0, t0 = 0;
+    function tick(ts){
+      if (!t0) t0 = ts;
+      var t = ts - t0;
+      frame(t);
+      raf = t < END + 50 ? requestAnimationFrame(tick) : 0;
+    }
+    function play(){
+      cancelAnimationFrame(raf); t0 = 0;
+      fig.classList.remove('end'); fig.classList.add('anim');
+      frame(0);
+      raf = requestAnimationFrame(tick);
+    }
+    btn.hidden = false;
+    btn.addEventListener('click', play);
+    if ('IntersectionObserver' in window){
+      var mio = new IntersectionObserver(function(es){
+        if (es[0].isIntersecting){ mio.disconnect(); play(); }
+      }, { threshold: .35 });
+      mio.observe($('#smap .smap-box'));
+    }
+  })();
 
   /* ---------- 공유 ---------- */
   $('#share').addEventListener('click', function(){
@@ -1199,9 +1403,9 @@ var ELECTIVE_OPEN_AT = Date.parse("2027-01-25T08:00:00+09:00"); // 선택특강 
       } else a.removeAttribute('aria-current');
     });
   }
-  var cta = $('#cta'), heroVisible = true, joinVisible = false, ttVisible = false;
+  var cta = $('#cta'), heroVisible = true, joinVisible = false, ttVisible = false, mapVisible = false;
   function updateCta(){
-    var show = !heroVisible && !joinVisible && !ttVisible;
+    var show = !heroVisible && !joinVisible && !ttVisible && !mapVisible;
     cta.classList.toggle('show', show);
     cta.setAttribute('aria-hidden', show ? 'false' : 'true');
     cta.tabIndex = show ? 0 : -1;
@@ -1214,6 +1418,7 @@ var ELECTIVE_OPEN_AT = Date.parse("2027-01-25T08:00:00+09:00"); // 선택특강 
     new IntersectionObserver(function(es){ heroVisible = es[0].isIntersecting; updateCta(); }).observe($('#top'));
     new IntersectionObserver(function(es){ joinVisible = es[0].isIntersecting; updateCta(); }).observe($('#join'));
     new IntersectionObserver(function(es){ ttVisible = es[0].isIntersecting; updateCta(); }).observe($('#timetable'));
+    new IntersectionObserver(function(es){ mapVisible = es[0].isIntersecting; updateCta(); }).observe($('#map'));
   }
 
   /* ---------- 시작 모션 건너뛰기 / 다시 보기 ---------- */
