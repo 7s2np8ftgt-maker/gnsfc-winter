@@ -28,6 +28,7 @@ python3 -m http.server 8000
 
 ## 이미지 메모
 
+- 시작 모션의 글자 조각은 `img/title-pieces.webp`(조각만 모은 이미지)와 `index.html` 제목(`#ttl`) 안의 좌표로 그려요. `title.webp` 를 바꾸면 조각 이미지와 좌표도 다시 만들어야 해요. 모션 없이 보려면 `?nointro` 를 붙이세요.
 - `img/church-660.webp` 는 모바일용 작은 사본이에요(`church.webp` 를 바꾸면 같이 다시 만들어 주세요).
 - 배경은 `img/bg.webp` 를 쓰고, WebP를 못 쓰는 브라우저는 `img/bg.jpg` 를 써요.
 
