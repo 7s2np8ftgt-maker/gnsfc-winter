@@ -33,8 +33,8 @@ python3 -m http.server 8000
 
 ## GitHub Pages 배포
 
-1. 이 폴더를 GitHub 저장소에 올리고 **Settings → Pages → Branch** 에서 배포할 브랜치와 `/ (root)` 를 고르세요.
-2. 배포 주소가 정해지면 `index.html` `<head>` 의 TODO 주석을 따라
-   - `og:image`, `twitter:image` 를 **절대경로**(예: `https://<계정>.github.io/<저장소>/img/og.jpg`)로 바꾸고
-   - `<meta property="og:url" content="배포 주소">` 를 추가하세요.
-   (카카오톡·SNS 미리보기는 상대경로 이미지를 읽지 못해요. 바꾼 뒤 카카오 공유 디버거에서 캐시를 지워 주세요.)
+- 저장소: https://github.com/7s2np8ftgt-maker/gnsfc-winter (공개)
+- 사이트 주소: https://7s2np8ftgt-maker.github.io/gnsfc-winter/
+- `main` 브랜치의 `/ (root)` 를 배포해요. `main` 에 푸시하면 1~2분 뒤 반영돼요.
+- `og:url`·`og:image`·`twitter:image` 는 위 주소의 절대경로로 들어가 있어요. 주소가 바뀌면 이것도 같이 고치세요.
+- 공유 썸네일을 바꾼 뒤 카카오톡 미리보기가 안 바뀌면 카카오 공유 디버거(developers.kakao.com/tool/debugger/sharing)에서 캐시를 지워 주세요.
