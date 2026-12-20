@@ -287,7 +287,7 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 
 /* ---------- 시간표: 4일 한 장 (시간 비례 높이) ---------- */
 .tt-card{padding:20px 5px 16px}
-@media (max-width:1023px){#timetable .wrap{padding:0 12px}}
+@media (max-width:1023px){#timetable .wrap{padding:0 12px}#tt-board .ev{padding:2px 3px}#tt-board .ev .t{line-height:1.1}#tt-board .ev .n{line-height:1.15;margin-top:0}#tt-board .ev .sub,#tt-board .ev .n small{display:none}}
 .board{--hr:52px;--H:50px;--ax:22px;--rows:18;display:grid;grid-template-columns:var(--ax) repeat(4,minmax(0,1fr));gap:0 2px;position:relative}
 .axis{position:relative;height:calc(var(--H) + var(--rows) * var(--hr))}
 .axis span{position:absolute;right:3px;top:calc(var(--H) + (var(--s) - 7) * var(--hr));transform:translateY(-50%);
@@ -303,10 +303,10 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .ev{position:absolute;left:0;right:0;top:calc((var(--s) - 7) * var(--hr) + 1px);height:calc((var(--e) - var(--s)) * var(--hr) - 3px);
   overflow:hidden;border-radius:6px;padding:3px;background:#fff;border:1px solid #e3dfd3;
   font-size:12px;line-height:1.18;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;color:var(--ink)}
-.ev .t{display:block;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:-.05em;white-space:nowrap}
-.ev .n{display:block;font-weight:700}
+.ev .t{display:block;font-size:12px;font-weight:500;color:#5d6880;font-variant-numeric:tabular-nums;letter-spacing:-.05em;white-space:nowrap}
+.ev .n{display:block;margin-top:1px;font-size:13px;font-weight:800;color:#16223d;letter-spacing:-.03em}
 .ev .n small{font-size:12px;font-weight:500;color:var(--muted)}
-.ev .sub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin-top:2px;color:var(--muted);font-weight:500}
+.ev .sub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin-top:3px;padding-top:3px;border-top:1px solid rgba(44,62,102,.14);color:#5d6880;font-weight:400}
 .ev .sub.x{display:none}
 .ev.k{background:#dfe8f5;border-color:#c3d3ea;border-left:2px solid var(--navy)}
 .ev.meal{background:var(--pink-l);border-color:#eed9db}
@@ -331,7 +331,8 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .tn-h{margin:18px 6px 8px;font-size:16px}
 .tn{list-style:none;margin:0 6px;padding:0;display:grid;gap:6px}
 .tn li{background:#fff;border:1px solid #ece8de;border-radius:8px;padding:9px 12px;font-size:14.5px;line-height:1.5;scroll-margin-top:calc(var(--nav-h) + 24px);transition:box-shadow .3s,border-color .3s}
-.tn li b{display:block;color:var(--navy);font-size:14px}
+.tn li b{display:block;margin-bottom:2px;color:var(--navy);font-size:15px;font-weight:800}
+.tn li{color:#4b576c}
 .tn li:target{border-color:var(--navy);box-shadow:0 0 0 3px rgba(143,176,216,.55)}
 @media (min-width:1024px){
   .wrap.wide{max-width:1000px}
@@ -341,11 +342,11 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
   .day h3{font-size:16px;flex-direction:row;gap:8px}
   .day h3 .dd{font-size:14px}
   .day h3 .today-b{margin:0}
-  .ev{padding:4px 9px;font-size:14px;line-height:1.35;letter-spacing:-.01em}
-  .ev .t{display:inline;font-size:13px;letter-spacing:0;margin-right:4px}
-  .ev .n{display:inline}
+  .ev{padding:3px 9px;font-size:14px;line-height:1.3;letter-spacing:-.01em}
+  .ev .t{display:inline;font-size:12.5px;letter-spacing:0;margin-right:5px}
+  .ev .n{display:inline;font-size:15px}
   .ev .n small{font-size:13px}
-  .ev .sub,.ev .sub.x{display:-webkit-box;-webkit-line-clamp:3;font-size:13px;line-height:1.4;margin-top:1px}
+  .ev .sub,.ev .sub.x{display:-webkit-box;-webkit-line-clamp:3;font-size:12.5px;line-height:1.35;margin-top:2px;padding-top:2px}
   .ev.k{border-left-width:3px}
   .ev:has(.more) .sub{padding-right:20px}
   .ev .more::after{width:18px;height:18px;right:6px;bottom:6px;background-size:18px}
@@ -619,7 +620,7 @@ footer p{margin:0}
         <span class="tape t3" aria-hidden="true"></span>
         <span class="when">1–3일차 저녁</span>
         <h3>저녁 경건회</h3>
-        <p>주강사 우병훈 목사의 말씀, 브라가 찬양팀 찬양, 기도회. 3일차는 교회별 기도회와 셀러브레이션.</p>
+        <p>찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</p>
       </article>
       <article class="card rv">
         <span class="when">2일차 오전 10:00–12:00</span>
@@ -777,7 +778,7 @@ footer p{margin:0}
       <h3 class="tn-h">자세히</h3>
       <ul class="tn">
         <li id="tn-1"><b>1일차 14:00–16:00 · 오프닝 세레머니(개회 경건회)</b>말씀: 성인수 목사 (경남지방 SFC 지도위원장)</li>
-        <li id="tn-2"><b>1–3일차 저녁 경건회</b>주강사 우병훈 목사의 말씀, 브라가 찬양팀 찬양, 기도회. 3일차는 교회별 기도회와 셀러브레이션.</li>
+        <li id="tn-2"><b>1–3일차 저녁 경건회</b>찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</li>
         <li id="tn-3"><b>2일차 전체특강 · 3일차 선택특강 · 2·3일차 오후 PG</b>반·주제·강사와 PG 내용은 <a href="#program">프로그램 안내</a>에 있어요.</li>
         <li id="tn-4"><b>2일차 23:00 · 정기대회</b>교회 대표 운동원</li>
         <li id="tn-5"><b>3일차 22:00– · 교회별 모임</b>저녁 경건회 이후 약 1시간 15분</li>
