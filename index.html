@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>제69회 경남지방SFC 겨울중고생대회 · 흩어진 성도여, 연합하여 교회로</title>
+<meta name="description" content="2027. 1. 27(수) – 30(토) 고신대학교 영도캠퍼스. 제69회 경남지방SFC 겨울중고생대회 입회 안내, 프로그램, 강사, 시간표, 오시는 길을 한곳에서 확인하세요.">
+<meta name="theme-color" content="#2c3e66">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="경남지방SFC">
+<meta property="og:title" content="제69회 경남지방SFC 겨울중고생대회">
+<meta property="og:description" content="흩어진 성도여, 연합하여 교회로 · 2027. 1. 27(수) – 30(토) 고신대학교 영도캠퍼스">
+<!-- TODO: 배포 주소가 정해지면 og:image / twitter:image 를 절대경로(https://…/img/og.jpg)로 바꾸고 og:url 도 추가하세요. (README 참고) -->
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="제69회 경남지방SFC 겨울중고생대회 포스터 이미지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="제69회 경남지방SFC 겨울중고생대회">
+<meta name="twitter:description" content="흩어진 성도여, 연합하여 교회로 · 2027. 1. 27(수) – 30(토) 고신대학교 영도캠퍼스">
+<meta name="twitter:image" content="img/og.jpg">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<!-- 웹폰트는 렌더링을 막지 않도록 비동기로 불러와요 -->
+<link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="preload" as="image" href="img/church.webp" imagesrcset="img/church-660.webp 660w, img/church.webp 1100w" imagesizes="(max-width: 599px) 220px, (max-width: 959px) 440px, 480px" fetchpriority="high">
+
+<style>
+:root{
+  --navy:#2c3e66; --navy-2:#3e5487; --sky:#8fb0d8; --sky-l:#dce8f5; --sky-ll:#eef4fa;
+  --pink:#e9c9cc; --pink-l:#f6e6e7; --ivory:#f8f6f1; --paper-2:#fffdf8;
+  --red:#a8403d; --ink:#26314a; --muted:#4b576c; --line:#d9d5ca;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  --nav-h:56px;
+  --shadow:0 1px 1px rgba(44,62,102,.06),0 6px 18px -6px rgba(44,62,102,.22);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+/* 부드러운 스크롤은 로드 후에만 켜요(첫 진입 해시 위치가 어긋나지 않도록) */
+html.smooth{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html.smooth{scroll-behavior:auto}}
+body{
+  margin:0;font-family:var(--sans);color:var(--ink);font-size:16px;line-height:1.7;
+  word-break:keep-all;overflow-wrap:break-word;background:#e3eaf1;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{ /* 고정 배경: 눈 오는 종이 텍스처 */
+  content:"";position:fixed;inset:0;z-index:-1;
+  background:#e3eaf1 url(img/bg.jpg) center bottom/cover no-repeat;
+  background-image:-webkit-image-set(url(img/bg.webp) 1x);
+  background-image:image-set(url(img/bg.webp) type("image/webp"),url(img/bg.jpg) type("image/jpeg"));
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--navy);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none}
+.skip:focus{top:12px}
+
+/* ---------- 상단 내비 ---------- */
+.topnav{position:sticky;top:0;z-index:50;height:var(--nav-h);display:flex;align-items:center;gap:6px;
+  background:rgba(248,246,241,.92);backdrop-filter:saturate(1.2) blur(8px);-webkit-backdrop-filter:saturate(1.2) blur(8px);
+  border-bottom:1px solid rgba(44,62,102,.12);padding:0 0 0 10px}
+.topnav .home{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px}
+.topnav .home img{width:30px;height:30px}
+.chips{flex:1;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 10px 0 2px;margin:0;list-style:none;
+  -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{display:flex;align-items:center;min-height:44px;padding:0 12px;white-space:nowrap;text-decoration:none;
+  color:var(--muted);font-weight:600;font-size:15px;border-radius:999px}
+.chips a span{padding:4px 2px;border-bottom:2px solid transparent}
+.chips a:hover{color:var(--navy)}
+.chips a.on{color:var(--navy)}
+.chips a.on span{border-bottom-color:var(--navy)}
+.chips a.hl span{color:var(--navy)}
+@media (min-width:900px){.chips{justify-content:center;-webkit-mask-image:none;mask-image:none}}
+
+/* ---------- 공통 레이아웃 ---------- */
+.wrap{max-width:600px;margin:0 auto;padding:0 18px}
+section.sec{padding:56px 0 8px;scroll-margin-top:calc(var(--nav-h) + 8px)}
+.sec-head{display:flex;flex-direction:column;align-items:center;margin:0 0 26px;text-align:center}
+.sec-head h2{margin:0;font-size:inherit}
+.sec-head .lbl{width:min(320px,82vw);height:auto}
+.sec-head .lbl.time{width:min(240px,62vw)}
+.sec-sub{margin:10px 0 0;color:var(--muted);font-size:15px}
+/* 텍스트형 섹션 제목: 찢어진 분홍 종이띠 + 테이프 */
+.strip{position:relative;display:inline-block;margin:0;padding:12px 30px 14px 34px;font-size:22px;font-weight:800;color:var(--navy);
+  letter-spacing:-.01em;line-height:1.35;transform:rotate(-1.2deg);
+  background:url(img/strip.webp) 96% 88%/146.3% 194% no-repeat}
+.strip::before{content:"";position:absolute;left:-14px;top:-12px;width:54px;height:30px;
+  background:url(img/tape2.webp) center/contain no-repeat;transform:rotate(-24deg);opacity:.95}
+.strip.sm{font-size:16px;padding:8px 22px 10px 26px;font-weight:700}
+.strip.sm::before{width:40px;height:22px;left:-10px;top:-8px}
+
+.card{position:relative;background:var(--ivory);border-radius:4px;box-shadow:var(--shadow);padding:22px 20px;margin:0 0 18px}
+.card.tilt-l{transform:rotate(-.6deg)} .card.tilt-r{transform:rotate(.5deg)}
+.card.paper{background:var(--paper-2)}
+.tape{position:absolute;pointer-events:none;width:86px;height:32px;top:-14px;left:50%;margin-left:-43px;
+  background:url(img/tape1.webp) center/contain no-repeat;transform:rotate(-3deg);opacity:.92}
+.tape.t0{background-image:url(img/tape0.webp);width:44px;height:40px;left:12px;margin:0;top:-16px;transform:rotate(4deg)}
+.tape.t2{background-image:url(img/tape2.webp)}
+.tape.t3{background-image:url(img/tape3.webp);left:auto;right:14px;margin:0;transform:rotate(6deg)}
+.card h3,.card h4{margin:0 0 6px;font-size:19px;color:var(--navy);line-height:1.4}
+.card p{margin:0 0 10px} .card p:last-child{margin-bottom:0}
+.muted{color:var(--muted)}
+.nw{white-space:nowrap}
+.small{font-size:14px}
+.warn{color:var(--red);font-weight:700}
+mark{background:linear-gradient(transparent 50%,var(--pink) 50%);color:inherit;padding:0 2px}
+
+/* 버튼 */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:12px;
+  font:inherit;font-weight:700;font-size:15.5px;text-decoration:none;cursor:pointer;border:1.5px solid var(--navy);
+  background:var(--navy);color:#fff;line-height:1.2;text-align:center;transition:transform .15s,background .15s}
+.btn:hover{background:var(--navy-2)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--sky-ll)}
+.btn.soft{background:var(--sky-l);border-color:var(--sky-l);color:var(--navy)}
+.btn.soft:hover{background:#cddff1}
+.btn.sm{min-height:44px;padding:0 12px;font-size:14.5px;border-radius:10px}
+.btn svg{width:18px;height:18px;flex:none}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btns.full>.btn{flex:1 1 140px}
+
+/* ---------- 히어로 ---------- */
+.hero{position:relative;overflow:hidden;padding:26px 0 40px}
+.hero-in{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 18px;display:grid;gap:8px}
+.hero-top{text-align:center;margin:6px 0 4px}
+.hero-top .strip{font-size:16px;font-weight:700;padding:9px 24px 11px 30px}
+.hero h1{margin:6px auto 0;max-width:560px}
+.hero h1 img{width:100%}
+.hero .church{max-width:440px;margin:-6px auto 0;width:92%}
+.verse{margin:4px auto 0;max-width:540px;text-align:center;color:var(--navy);font-size:15.5px;line-height:1.8}
+.verse p{margin:0}
+.verse cite{display:block;margin-top:4px;font-style:normal;font-size:14px;color:var(--muted);font-weight:600}
+.dday{display:flex;justify-content:center;margin:14px 0 2px}
+.dday b{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:999px;padding:9px 18px;
+  font-size:16px;font-weight:700;box-shadow:0 6px 14px -6px rgba(44,62,102,.55);letter-spacing:-.01em}
+.dday b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pink);flex:none}
+.info{margin:16px auto 0;max-width:560px;width:100%}
+.info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 14px}
+.info dt{font-weight:800;color:var(--navy);font-size:14.5px;padding-top:2px;white-space:nowrap}
+.info dd{margin:0}
+.info dd .muted{display:block;font-size:14px}
+.fees-inline{display:flex;flex-wrap:wrap;gap:4px 12px}
+.hero .btns{margin:16px auto 0;max-width:560px;width:100%}
+.hero .note{max-width:560px;margin:12px auto 0;text-align:center;font-size:14.5px;color:var(--muted);
+  background:rgba(255,255,255,.55);border-radius:10px;padding:10px 14px}
+.hero-text{display:flex;flex-direction:column}
+.hero-text .verse{margin-top:22px}
+/* 모바일 첫 화면: 일러스트를 줄이고 정보 카드를 위로 */
+@media (max-width:599px){
+  .hero{padding:14px 0 32px}
+  .hero-top{margin:2px 0 0}
+  .hero h1{margin-top:2px;max-width:330px}
+  .hero .church{max-width:220px;margin-top:-8px}
+  .dday{margin:8px 0 0}
+  .info{margin-top:12px;padding:16px 16px 14px}
+  .info dl{gap:6px 12px;line-height:1.55}
+  .info dd:first-of-type .muted{display:inline;margin-left:4px}
+  .info .tape{display:none}
+  .hero .btns{margin-top:12px}
+}
+@media (min-width:960px){
+  .hero{padding:40px 0 64px}
+  .hero-in{grid-template-columns:1.05fr 1fr;column-gap:48px;align-items:center}
+  .hero-art{grid-column:1;grid-row:1 / span 2}
+  .hero-text{grid-column:2}
+  .hero .church{max-width:480px}
+  .hero-top{text-align:left}
+  .dday{justify-content:flex-start}
+  .hero-text .verse{order:-1;text-align:left;margin:4px 0 0}
+  .hero .note{text-align:left}
+}
+/* 눈 */
+.snow{position:absolute;inset:0;pointer-events:none;z-index:0}
+.snow::before,.snow::after{content:"";position:absolute;inset:-200px 0 0 0;
+  background-image:radial-gradient(3px 3px at 20px 30px,#fff 60%,transparent 61%),radial-gradient(2px 2px at 90px 140px,#fff 60%,transparent 61%),
+    radial-gradient(3px 3px at 160px 60px,rgba(255,255,255,.9) 60%,transparent 61%),radial-gradient(2px 2px at 230px 190px,#fff 60%,transparent 61%),
+    radial-gradient(2.5px 2.5px at 50px 220px,rgba(255,255,255,.85) 60%,transparent 61%);
+  background-size:260px 260px;animation:snow 22s linear infinite;opacity:.8}
+.snow::after{background-size:380px 380px;animation-duration:34s;opacity:.55;filter:blur(.6px)}
+@keyframes snow{from{transform:translateY(0)}to{transform:translateY(260px)}}
+.snow::after{animation-name:snow2}
+@keyframes snow2{from{transform:translate(0,0)}to{transform:translate(-40px,380px)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
+
+/* ---------- 주제 해설 ---------- */
+.essay h3{font-size:18px;margin:22px 0 8px;color:var(--navy)}
+.essay h3:first-child{margin-top:0}
+.essay p{margin:0 0 12px;text-align:justify}
+.essay details summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;
+  font-weight:700;color:var(--navy);padding:0 16px;border-radius:999px;background:var(--sky-l);margin-top:4px}
+.essay details summary::-webkit-details-marker{display:none}
+.essay details summary::after{content:"";width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translateY(-2px)}
+.essay details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.essay details[open] summary{order:2}
+.essay details[open]{display:flex;flex-direction:column;align-items:flex-start}
+.essay .less{display:none} .essay details[open] .less{display:inline} .essay details[open] .more{display:none}
+
+/* ---------- 프로그램 ---------- */
+.prog{display:grid;gap:14px}
+.prog .card{margin:0}
+.when{display:inline-block;font-size:13px;font-weight:700;color:var(--navy);background:var(--sky-l);border-radius:6px;padding:2px 8px;margin-bottom:8px}
+.prog .who{font-size:14.5px;color:var(--muted);margin:6px 0 0}
+.classes{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.classes li{display:flex;flex-wrap:wrap;gap:2px 10px;padding:8px 10px;background:#fff;border-radius:8px;border:1px solid #ece8de;font-size:15px}
+.classes li b{color:var(--navy);min-width:7.5em}
+.topics{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.topics li{padding:8px 10px;background:#fff;border-radius:8px;border:1px solid #ece8de;font-size:14px;line-height:1.45}
+.topics li b{display:block;color:var(--navy);font-size:15px}
+.callout{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--pink-l);border-left:4px solid var(--pink);font-size:15px}
+.elective{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.elective .btn{flex:1 1 220px}
+.elective .btn[aria-disabled="true"]{background:#e4e7ec;border-color:#d3d8e0;color:#5b667a;cursor:not-allowed}
+.elective .left{font-size:14px;font-weight:700;color:var(--navy)}
+.elective .left:empty{display:none}
+.pg{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.pg li{background:#fff;border-radius:8px;border:1px solid #ece8de;padding:10px 12px;font-size:15px}
+.pg li b{display:block;color:var(--navy)}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini .card{padding:16px 14px}
+.mini .card h3{font-size:16.5px}
+.mini .card p{font-size:14.5px}
+
+/* ---------- 강사 ---------- */
+.main-sp{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
+.main-sp img{width:120px;height:auto;border-radius:4px;box-shadow:0 4px 12px -4px rgba(0,0,0,.3);transform:rotate(-2deg);border:5px solid #fff}
+.main-sp .role{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--navy);border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.main-sp h3{font-size:22px;margin:0}
+.main-sp p{margin:4px 0 0;font-size:15px}
+@media (min-width:480px){.main-sp{grid-template-columns:150px 1fr}.main-sp img{width:150px}}
+.sp-group{margin:26px 0 10px;font-size:17px;color:var(--navy);display:flex;align-items:center;gap:8px}
+.sp-group::after{content:"";flex:1;height:1px;background:rgba(44,62,102,.22)}
+.sp-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:520px){.sp-grid{grid-template-columns:repeat(3,1fr)}}
+.sp{background:var(--ivory);border-radius:6px;box-shadow:var(--shadow);padding:16px 10px 14px;text-align:center}
+.sp img,.sp .ph{width:84px;height:84px;border-radius:50%;margin:0 auto 8px;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(44,62,102,.25)}
+.sp .ph{display:flex;align-items:center;justify-content:center;background:var(--sky-l);color:var(--navy);font-size:30px;font-weight:800}
+.sp .tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--navy);background:var(--pink-l);border-radius:999px;padding:1px 10px;margin-bottom:4px}
+.sp .nm{display:block;font-weight:800;font-size:16px;color:var(--ink)}
+.sp .org{display:block;font-size:13.5px;color:var(--muted)}
+
+/* ---------- 시간표 ---------- */
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 14px}
+.tabs button{font:inherit;cursor:pointer;min-height:56px;border-radius:12px;border:1.5px solid rgba(44,62,102,.25);background:rgba(255,255,255,.7);
+  color:var(--navy);line-height:1.2;padding:6px 2px}
+.tabs button b{display:block;font-size:15px}
+.tabs button span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.tabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tabs button[aria-selected="true"] span{color:#dbe5f5}
+.tabs button .today{display:inline-block;font-size:11px;background:var(--pink);color:var(--navy);border-radius:4px;padding:0 4px;margin-left:2px}
+.tt{list-style:none;margin:0;padding:0}
+.tt li{display:grid;grid-template-columns:7.3em 1fr;gap:10px;padding:10px 2px;border-bottom:1px dashed var(--line);align-items:baseline}
+.tt li:last-child{border-bottom:0}
+.tt time,.tt .t{font-variant-numeric:tabular-nums;font-weight:700;color:var(--navy);font-size:14.5px;white-space:nowrap}
+.tt .k{font-weight:700}
+.tt .k::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sky);margin-left:6px;vertical-align:middle}
+
+/* ---------- 입회 ---------- */
+.fees{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fees li{background:var(--ivory);border-radius:6px;box-shadow:var(--shadow);padding:14px 6px;text-align:center}
+.fees li:nth-child(1){transform:rotate(-1deg);border-top:5px solid var(--sky)}
+.fees li:nth-child(2){border-top:5px solid var(--pink)}
+.fees li:nth-child(3){transform:rotate(1deg);border-top:5px solid #c9d6c3}
+.fees .n{display:block;font-size:14px;font-weight:700;color:var(--muted)}
+.fees .p{display:block;font-size:19px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.3;margin-top:4px}
+.fees .s{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+@media (max-width:370px){.fees .p{font-size:17px}}
+.foot{font-size:14px;color:var(--muted);margin:0 0 18px;padding-left:2px}
+.period{display:flex;gap:12px;align-items:flex-start}
+.period .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--sky-l);display:flex;align-items:center;justify-content:center;color:var(--navy)}
+.step{position:relative;padding-top:30px}
+.step-badge{position:absolute;top:-14px;left:16px;font-weight:800;font-size:15px;letter-spacing:.08em;line-height:1.9;color:var(--navy);
+  background:var(--pink);padding:1px 14px;transform:rotate(-2deg);box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.step.two .step-badge{background:var(--sky-l)}
+.step > h3{font-size:20px;margin-bottom:14px}
+.substeps{list-style:none;counter-reset:s;margin:0;padding:0}
+.substeps > li{counter-increment:s;position:relative;padding:0 0 22px 40px}
+.substeps > li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;
+  font-weight:800;font-size:14.5px;display:flex;align-items:center;justify-content:center}
+.substeps > li::after{content:"";position:absolute;left:13px;top:32px;bottom:6px;border-left:2px dotted rgba(44,62,102,.3)}
+.substeps > li:last-child{padding-bottom:0}
+.substeps > li:last-child::after{display:none}
+.substeps h4{margin:0 0 6px;font-size:16.5px;color:var(--ink);line-height:1.6}
+.substeps p{margin:0 0 8px;font-size:15px}
+.rules{border:1px solid #e6e1d4;border-radius:10px;background:#fff}
+.rules summary{cursor:pointer;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 14px;font-weight:700;color:var(--navy);list-style:none}
+.rules summary::-webkit-details-marker{display:none}
+.rules summary::after{content:"";width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);margin-right:4px;transition:transform .2s}
+.rules[open] summary::after{transform:rotate(-135deg)}
+.rules ol{margin:0;padding:0 14px 14px 34px;font-size:14.5px}
+.rules ol li{margin:0 0 6px}
+.code{display:block;font-family:inherit;background:var(--sky-ll);border:1px solid #d3e0ee;border-radius:8px;padding:10px 12px;font-size:14.5px;font-weight:600;color:var(--navy);word-break:break-all;margin:6px 0 8px}
+.helper{margin:10px 0 0;padding:14px;border-radius:10px;background:#fff;border:1.5px dashed var(--sky)}
+.helper .h-title{font-weight:800;font-size:15px;color:var(--navy);margin:0 0 10px;display:flex;align-items:center;gap:6px}
+.field{display:block;margin:0 0 10px}
+.field > span{display:block;font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.field input{width:100%;font:inherit;font-size:16px;min-height:46px;padding:8px 12px;border:1.5px solid #cfd6e0;border-radius:10px;background:#fff;color:var(--ink)}
+.field input:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(143,176,216,.45)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.total{font-size:15px;margin:-2px 0 10px;color:var(--navy);font-weight:700}
+.preview-l{font-size:13.5px;font-weight:700;color:var(--muted);margin:0}
+.addr-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 4px}
+.addr-row .v{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:.01em}
+.acct{background:#fff;border:1px solid #e6e1d4;border-radius:10px;padding:12px 14px;margin:6px 0 8px}
+.acct .bank{font-size:14px;color:var(--muted);font-weight:700}
+.acct .no{display:block;font-size:20px;font-weight:800;color:var(--navy);letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.acct .holder{font-size:14px;color:var(--muted)}
+.rates{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;border:0;padding:0}
+.rates legend{font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:4px;padding:0}
+.rates label{position:relative}
+.rates input{position:absolute;opacity:0;width:1px;height:1px}
+.rates label span{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;border:1.5px solid #cfd6e0;font-size:14px;font-weight:700;cursor:pointer;background:#fff}
+.rates input:checked + span{border-color:var(--navy);background:var(--navy);color:#fff}
+.rates input:focus-visible + span{outline:3px solid var(--navy);outline-offset:2px}
+.sum{font-size:22px;font-weight:800;color:var(--navy);margin:2px 0 0}
+.sum small{font-size:13.5px;color:var(--muted);font-weight:600;display:block}
+ul.dots{margin:0 0 10px;padding-left:20px;font-size:15px}
+ul.dots li{margin:0 0 6px}
+
+/* ---------- 생활안내 ---------- */
+.guide .card h3{display:flex;align-items:center;gap:8px}
+.guide .card h3 .ic{width:30px;height:30px;border-radius:50%;background:var(--sky-l);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.guide .card h3 .ic svg{width:17px;height:17px}
+.items{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:6px 0 10px;padding:0}
+.items li{background:#fff;border:1px solid #e3ded2;border-radius:999px;padding:4px 12px;font-size:14.5px;font-weight:600}
+
+/* ---------- 오시는 길 ---------- */
+.place .nm{font-size:19px;font-weight:800;color:var(--navy);margin:0}
+.place .ad{margin:2px 0 14px;color:var(--muted)}
+.spots{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.spots li{background:#fff;border:1px solid #e6e1d4;border-radius:10px;padding:10px 12px;font-size:14.5px;line-height:1.45}
+.spots li b{display:block;font-size:13px;color:var(--muted)}
+.spots li span{font-weight:700;color:var(--navy)}
+
+/* ---------- 기도제목 ---------- */
+.pray .card{padding-top:26px}
+.pray .no{position:absolute;top:-16px;left:16px;font-size:20px;font-weight:800;letter-spacing:.04em;color:var(--navy);line-height:1;
+  background:var(--pink);padding:7px 12px 6px;transform:rotate(-3deg)}
+.pray ul{margin:6px 0 0;padding-left:18px}
+.pray li{margin:0 0 8px;font-size:15.5px}
+.pray li::marker{color:var(--sky)}
+
+/* ---------- 문의 ---------- */
+.contacts{list-style:none;margin:0;padding:0}
+.contacts li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.contacts li:last-child{border-bottom:0}
+.contacts .r{display:block;font-size:13px;color:var(--muted);font-weight:700}
+.contacts .nm{font-weight:800}
+.contacts .ph{display:block;font-size:14.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* ---------- 푸터 ---------- */
+footer{padding:40px 18px 120px;text-align:center;color:var(--muted);font-size:14px}
+footer img{width:190px;margin:0 auto 10px}
+footer p{margin:0}
+
+/* ---------- 하단 CTA / 토스트 ---------- */
+.cta{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,140%);
+  transition:transform .3s ease;box-shadow:0 10px 24px -8px rgba(44,62,102,.6);border-radius:999px;padding:0 24px;min-height:50px;font-size:16px}
+.cta.show{transform:translate(-50%,0)}
+@media (min-width:900px){.cta{display:none}}
+@media (prefers-reduced-motion:reduce){.cta{transition:none}}
+.toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom));z-index:70;transform:translate(-50%,20px);opacity:0;
+  background:rgba(38,49,74,.95);color:#fff;padding:10px 18px;border-radius:999px;font-size:14.5px;font-weight:600;pointer-events:none;
+  transition:opacity .2s,transform .2s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 스크롤 등장 ---------- */
+.js .rv{opacity:0;translate:0 14px;transition:opacity .6s ease,translate .6s ease}
+.js .rv.in{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;translate:none;transition:none}}
+@media print{.topnav,.cta,.toast,.snow{display:none}.js .rv{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<nav class="topnav" aria-label="섹션 바로가기">
+  <a class="home" href="#top" aria-label="맨 위로"><img src="img/icon.png" alt="" width="30" height="30"></a>
+  <ul class="chips" id="chips">
+    <li><a href="#theme"><span>주제</span></a></li>
+    <li><a href="#join" class="hl"><span>입회</span></a></li>
+    <li><a href="#program"><span>프로그램</span></a></li>
+    <li><a href="#speakers"><span>강사</span></a></li>
+    <li><a href="#timetable"><span>시간표</span></a></li>
+    <li><a href="#guide"><span>생활안내</span></a></li>
+    <li><a href="#map"><span>오시는 길</span></a></li>
+    <li><a href="#pray"><span>기도제목</span></a></li>
+    <li><a href="#contact"><span>문의</span></a></li>
+  </ul>
+</nav>
+
+<main id="main">
+<!-- ================= 1. 히어로 ================= -->
+<header class="hero" id="top">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="hero-art">
+      <p class="hero-top"><span class="strip">제69회 경남지방SFC 겨울 중고생대회</span></p>
+      <h1><img src="img/title.webp" width="1400" height="521" alt="흩어진 성도여, 연합하여 교회로"></h1>
+      <img class="church" src="img/church.webp" srcset="img/church-660.webp 660w, img/church.webp 1100w" sizes="(max-width: 599px) 220px, (max-width: 959px) 440px, 480px" width="1100" height="993" fetchpriority="high" alt="종이 콜라주로 만든 구름 위의 교회 일러스트">
+    </div>
+    <div class="hero-text">
+      <p class="dday" aria-live="polite"><b id="dday">선입회 2026. 12. 29 – 2027. 1. 19</b></p>
+      <div class="card info tilt-r">
+        <span class="tape" aria-hidden="true"></span>
+        <dl>
+          <dt>일시</dt><dd>2027. 1. 27(수) – 30(토) <span class="muted">3박 4일</span></dd>
+          <dt>장소</dt><dd>고신대학교 영도캠퍼스 <span class="muted">부산광역시 영도구 와치로 194</span></dd>
+          <dt>주강사</dt><dd>우병훈 목사 <span class="muted">고신대학교 신학과</span></dd>
+          <dt>찬양</dt><dd>브라가 찬양팀</dd>
+          <dt>입회비</dt><dd><span class="fees-inline"><span>선입회 <b>11만 5천원</b></span><span>당일입회 <b>13만 5천원</b></span><span>미래자립교회 <b>8만원</b></span></span></dd>
+        </dl>
+      </div>
+      <div class="btns full">
+        <a class="btn" href="#join">입회 안내</a>
+        <a class="btn ghost" href="#program">프로그램 보기</a>
+      </div>
+      <p class="note">입회는 교회 단위로 받아요. 학생은 우리 교회 선생님·교역자께 신청해 주세요.</p>
+      <blockquote class="verse">
+        <p>“그의 안에서 건물마다 서로 연결하여 주 안에서 성전이 되어 가고 너희도 성령 안에서 하나님이 거하실 처소가 되기 위하여 그리스도 예수 안에서 함께 지어져 가느니라”</p>
+        <cite>에베소서 2:21–22</cite>
+      </blockquote>
+    </div>
+  </div>
+</header>
+
+<!-- ================= 3. 주제 해설 ================= -->
+<section class="sec" id="theme" aria-labelledby="theme-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="strip" id="theme-h">주제 해설</h2></div>
+    <article class="card paper essay rv">
+      <span class="tape t0" aria-hidden="true"></span>
+      <h3>흩어지는 세상, 단절된 성도</h3>
+      <p>오늘날 세상은 개인주의가 팽배해 있습니다. 함께 모이기보다 혼자이길 선호하며, 단절이 익숙한 세상입니다. 그렇다면 우리의 교회는 어떤가요? 안타깝게도 교회 역시 세상과 다르지 않습니다. 연합하기보다 개인의 신앙만 지키려는 모습이 보입니다. 서로 교제하기보다 각자의 삶으로 돌아가기에 바쁠 뿐입니다.</p>
+      <p>이렇게 단절된 모습은 주님이 원하시는 교회가 아닙니다. "모이기를 폐하는 어떤 사람들의 습관과 같이 하지 말고 오직 권하여 그 날이 가까움을 볼수록 더욱 그리하자(히브리서 10:25)" 각자의 신앙을 지키는 것만으로 벅차다며 연합하지 않는 모습은 참된 교회의 모습이 될 수 없습니다. 그렇다면 파편화된 이 현실 가운데 우리 SFC 운동원들은 무엇을 할 수 있을까요? 평소 중요하게 생각했지만 실천하지 않았던 교회 연합에 대해 다시 생각해봅시다.</p>
+      <details>
+        <summary><span class="more">더 읽기</span><span class="less">접기</span></summary>
+        <div>
+          <h3>우리는 왜 교회로 모여야 하는가?</h3>
+          <p>먼저 한 가지 질문을 드리고 싶습니다. 우리는 왜 교회로 모여야 할까요? 이 질문에 선뜻 답하지 못하는 이유는, 아마도 사람마다 교회에 대한 정의가 제각기 다르기 때문일 것입니다. 흔히 교회를 영적 환자들이 모이는 곳이라고 말합니다. 그러나 저마다 자신의 어려움과 위로만을 토로하며 지체의 영적 상태와 신앙에는 무관심할 때, 교회의 한 몸 됨은 점점 희미해지고 맙니다. 더 나아가, 오직 나 자신의 시선으로만 자신을 바라보며 공동체로 함께 모이는 일을 소홀히 하는 것도 멈춰야 합니다. 이제 우리는 초심으로 돌아가, 성경이 말하는 참된 교회 공동체가 무엇인지를 다시 배워야 할 때입니다.</p>
+          <p>참된 교회 공동체를 다시 배우기 위해 우리는 어떻게 모여야 할까요? 교회에서 공동체의 중요성을 알지만, 막상 모이는 것이 쉽지는 않습니다. 지체들 간에 보이지 않는 관계의 선이 존재하기도 합니다. 때로는 가십과 소문, 그리고 각자의 잣대로 타인을 판단하며 공동체 안에 벽을 세우기도 합니다. 이러한 장벽들은 우리의 죄에서 비롯됩니다. ‘나 중심’이라는 죄성은 우리의 의지나 노력만으로 극복할 수 없습니다. 내 힘만으로는 다른 지체를 온전히 품어낼 수 없음을 고백하며 우리는 성령의 은혜가 절대적으로 필요함을 고백해야 합니다. 하나님의 은혜 없이 단 하루도, 어떤 관계도 바로 세울 수 없음을 알아야 합니다. 우리는 자신의 기준을 내려놓고 은혜를 구하며 모여야 합니다. 어떻게 해야 내 주관을 버리고 서로의 다름을 은혜로 덮어 하나로 모일 수 있는지, 치열하게 고민해야 합니다.</p>
+          <h3>흩어진 성도여, 연합하여 교회로</h3>
+          <p>우리가 교회로 모여야 하는 이유를 다시 한번 생각해 봅시다. 교회는 그저 즐거움을 위해 모인 공동체가 아닙니다. 교회가 흩어지지 않고 모여야 하는 이유는 우리끼리의 만족과 위로를 넘어, 세상 속에서 하나님 나라의 빛과 소금이 되기 위함입니다. 늘 고백하는 SFC 강령을 다시 한번 떠올려 봅시다. 강령은 우리의 목적이 '세상의 빛과 소금이 되는 것'이라고 말합니다. 파편화된 교회는 결코 세상에 선한 영향력을 끼칠 수 없습니다. 우리는 종종 "믿지 않는 자를 어떻게 전도할까" 고민하지만, 그 해답은 바로 우리의 '연합'에 있습니다. 우리가 내 기준을 버리고 사랑으로 뭉칠 때, 세상은 비로소 우리를 통해 살아계신 하나님을 보게 될 것입니다. 우리의 하나 됨, 그 자체가 세상을 향한 가장 강력한 복음입니다. 홀로 신앙하는 편안함보다 함께 모여 연합함이 '더 좋은' 이유는, 그 연합만이 세상을 살리는 빛이 되기 때문입니다. 그렇다면 우리는 세상에 하나님의 살아계심을 드러내기 위해, 흩어짐의 편안함을 버리고 기꺼이 모이는 수고를 감당할 준비가 되어 있습니까?</p>
+          <p>이제 우리는 이 질문 앞에 서 있습니다. 나의 편안함을 기꺼이 포기하고 지체의 손을 잡는 삶의 고백을 해야 합니다. 서로의 다름이 연합을 방해하는 걸림돌이 아니라, 오히려 함께 지어져 가는 훌륭한 건축 재료가 됨을 깨닫기 원합니다. 참된 연합의 의미를 회복할 때, 우리는 비로소 세상을 향한 빛과 소금의 사명을 다할 수 있습니다. 흩어져 살던 우리가 모퉁잇돌 되신 그리스도 안에서 다시금 단단히 연결되어, 세상 가운데 살아계신 하나님을 드러내는 온전한 공동체로 세워지기를 간절히 소망합니다.</p>
+        </div>
+      </details>
+    </article>
+  </div>
+</section>
+
+<!-- ================= 4. 프로그램 ================= -->
+<section class="sec" id="program" aria-labelledby="program-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="program-h"><img class="lbl" src="img/label-program.webp" width="700" height="205" alt="프로그램 안내" loading="lazy"></h2></div>
+    <div class="prog">
+      <article class="card rv">
+        <span class="when">1일차 14:00</span>
+        <h3>개회 경건회</h3>
+        <p class="who">말씀: 성인수 목사 (경남지방 SFC 지도위원장)</p>
+      </article>
+      <article class="card tilt-r rv">
+        <span class="tape t3" aria-hidden="true"></span>
+        <span class="when">1–3일차 저녁</span>
+        <h3>저녁 경건회</h3>
+        <p>주강사 우병훈 목사의 말씀, 브라가 찬양팀 찬양, 기도회. 3일차는 교회별 기도회와 셀러브레이션.</p>
+      </article>
+      <article class="card rv">
+        <span class="when">2일차 오전 10:00–12:00</span>
+        <h3>전체특강 <span class="muted small">「종교개혁과 교회」</span></h3>
+        <p class="small muted">학년별로 3반으로 나눠 들어요.</p>
+        <ul class="classes">
+          <li><b>중등부 <span class="muted small">중1–중3</span></b><span>박정흠 목사 (가음정교회)</span></li>
+          <li><b>고등1부 <span class="muted small">고1·고2</span></b><span>이사현 목사 (창원세광교회)</span></li>
+          <li><b>고등2부 <span class="muted small">고3·예비대</span></b><span>안성복 목사 (창원교회)</span></li>
+        </ul>
+      </article>
+      <article class="card tilt-l rv">
+        <span class="tape" aria-hidden="true"></span>
+        <span class="when">3일차 오전 10:00–12:00</span>
+        <h3>선택특강</h3>
+        <p class="small muted">8개 주제 중 1개를 골라요.</p>
+        <ul class="topics">
+          <li><b>말씀</b>김성민 목사 (가음정교회)</li>
+          <li><b>성례</b>정규호 목사 (명곡교회)</li>
+          <li><b>기도와 찬양</b>조희래 목사 (한빛교회)</li>
+          <li><b>SFC</b>유찬양 강도사 (작은빛교회)</li>
+          <li><b>섬김</b>박호진 전도사 (진영교회)</li>
+          <li><b>결혼</b>이충만 목사 (본산교회)</li>
+          <li><b>전도</b>진형민 강도사 (반송제일교회)</li>
+          <li><b>예비대</b>김규리 간사 (경남창원지부SFC)</li>
+        </ul>
+        <p class="callout"><b>선택특강은 1월 25일(월) 오전 8시에 구글폼을 통해 선착순으로 신청받아요.</b></p>
+        <!-- TODO: 구글폼 링크 → 아래 <script> 맨 위 ELECTIVE_FORM_URL 에 넣으면 시각이 되면 자동으로 버튼이 열려요. -->
+        <div class="elective">
+          <a class="btn" id="elective-btn" role="link" aria-disabled="true" aria-describedby="elective-left">1월 25일(월) 오전 8시에 열려요</a>
+          <span class="left" id="elective-left" aria-live="polite"></span>
+        </div>
+      </article>
+      <article class="card rv">
+        <span class="when">2·3일차 오후</span>
+        <h3>오후 PG</h3>
+        <ol class="pg">
+          <li><b>1) “흩어진 각 사람”</b>우리는 세상 속에서, 서로 다른 배경과 상황에 흩어져 살아가지만 하나님의 성전됨을 깨닫는 시간을 가집니다.</li>
+          <li><b>2) “하나로 지어져 가는 성전”</b>모퉁잇돌 되신 그리스도 예수 안에서 흩어졌던 우리가 서로 연결되고 연합하여 거룩한 하나님의 교회로 함께 지어져 가는 시간을 가집니다.</li>
+        </ol>
+      </article>
+      <div class="mini">
+        <article class="card tilt-r rv"><span class="when">매일</span><h3>조별 모임</h3></article>
+        <article class="card tilt-l rv"><span class="when">3일차 저녁</span><h3>교회별 모임</h3><p class="muted">저녁 경건회 이후 약 1시간 15분</p></article>
+        <article class="card tilt-l rv"><span class="when">2일차 밤</span><h3>정기대회</h3><p class="muted">교회 대표 운동원</p></article>
+        <article class="card tilt-r rv"><span class="when">4일차 11:00</span><h3>폐회 경건회</h3><p class="muted">말씀: 장민석 목사 (경남창원지부 SFC 책임간사)</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. 강사 ================= -->
+<section class="sec" id="speakers" aria-labelledby="speakers-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="speakers-h"><img class="lbl" src="img/label-speaker.webp" width="700" height="184" alt="강사소개" loading="lazy"></h2></div>
+    <article class="card paper rv">
+      <span class="tape t2" aria-hidden="true"></span>
+      <div class="main-sp">
+        <img src="img/sp/woo-bh.webp" width="272" height="330" alt="우병훈 목사 사진" loading="lazy">
+        <div>
+          <span class="role">주강사 · 저녁 경건회</span>
+          <h3>우병훈 목사</h3>
+          <p class="muted">고신대학교 신학과</p>
+          <p>『교회를 아는 지식』, 『기독교 윤리학』 등 저자</p>
+        </div>
+      </div>
+    </article>
+    <div class="mini">
+      <article class="card tilt-l rv"><span class="when">개회 경건회</span><h3>성인수 목사</h3><p class="muted">경남지방 SFC 지도위원장</p></article>
+      <article class="card tilt-r rv"><span class="when">폐회 경건회</span><h3>장민석 목사</h3><p class="muted">경남창원지부 SFC 책임간사</p></article>
+    </div>
+
+    <h3 class="sp-group">전체특강 <span class="muted small">종교개혁과 교회</span></h3>
+    <ul class="sp-grid">
+      <li class="sp rv"><img src="img/sp/park-jh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">중등부</span><span class="nm">박정흠 목사</span><span class="org">가음정교회</span></li>
+      <li class="sp rv"><img src="img/sp/lee-sh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">고등1부</span><span class="nm">이사현 목사</span><span class="org">창원세광교회</span></li>
+      <li class="sp rv"><img src="img/sp/ahn-sb.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">고등2부</span><span class="nm">안성복 목사</span><span class="org">창원교회</span></li>
+    </ul>
+
+    <h3 class="sp-group">선택특강</h3>
+    <ul class="sp-grid">
+      <li class="sp rv"><img src="img/sp/kim-sm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">말씀</span><span class="nm">김성민 목사</span><span class="org">가음정교회</span></li>
+      <li class="sp rv"><img src="img/sp/jung-kh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">성례</span><span class="nm">정규호 목사</span><span class="org">명곡교회</span></li>
+      <li class="sp rv"><img src="img/sp/cho-hr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">기도와 찬양</span><span class="nm">조희래 목사</span><span class="org">한빛교회</span></li>
+      <li class="sp rv"><img src="img/sp/yoo-cy.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">SFC</span><span class="nm">유찬양 강도사</span><span class="org">작은빛교회</span></li>
+      <li class="sp rv"><img src="img/sp/park-hj.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">섬김</span><span class="nm">박호진 전도사</span><span class="org">진영교회</span></li>
+      <li class="sp rv"><img src="img/sp/lee-cm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">결혼</span><span class="nm">이충만 목사</span><span class="org">본산교회</span></li>
+      <li class="sp rv"><span class="ph" aria-hidden="true">진</span><span class="tag">전도</span><span class="nm">진형민 강도사</span><span class="org">반송제일교회</span></li>
+      <li class="sp rv"><span class="ph" aria-hidden="true">김</span><span class="tag">예비대</span><span class="nm">김규리 간사</span><span class="org">경남창원지부SFC</span></li>
+    </ul>
+
+    <h3 class="sp-group">찬양</h3>
+    <article class="card tilt-r rv"><h4>브라가 찬양팀</h4><p class="muted">경남 마창지부SFC 찬양팀</p></article>
+  </div>
+</section>
+
+<!-- ================= 6. 시간표 ================= -->
+<section class="sec" id="timetable" aria-labelledby="timetable-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="timetable-h"><img class="lbl time" src="img/label-time.webp" width="587" height="117" alt="시간표 (Time Table)" loading="lazy"></h2></div>
+    <div class="card paper rv">
+      <span class="tape" aria-hidden="true"></span>
+      <div class="tabs" role="tablist" aria-label="대회 일자">
+        <button type="button" role="tab" id="tab-1" aria-controls="day-1" aria-selected="true" data-date="2027-01-27"><b>1일차</b><span>1.27(수)</span></button>
+        <button type="button" role="tab" id="tab-2" aria-controls="day-2" aria-selected="false" tabindex="-1" data-date="2027-01-28"><b>2일차</b><span>1.28(목)</span></button>
+        <button type="button" role="tab" id="tab-3" aria-controls="day-3" aria-selected="false" tabindex="-1" data-date="2027-01-29"><b>3일차</b><span>1.29(금)</span></button>
+        <button type="button" role="tab" id="tab-4" aria-controls="day-4" aria-selected="false" tabindex="-1" data-date="2027-01-30"><b>4일차</b><span>1.30(토)</span></button>
+      </div>
+      <div role="tabpanel" id="day-1" aria-labelledby="tab-1" tabindex="0">
+        <ol class="tt">
+          <li><span class="t">12:00–14:00</span><span class="k">입회</span></li>
+          <li><span class="t">14:00–16:00</span><span class="k">오프닝 세레머니(개회 경건회)</span></li>
+          <li><span class="t">16:00–17:00</span><span>조별 모임</span></li>
+          <li><span class="t">17:00–19:00</span><span>저녁 식사</span></li>
+          <li><span class="t">19:00–23:00</span><span class="k">저녁 경건회</span></li>
+          <li><span class="t">23:00</span><span>세면 및 취침</span></li>
+        </ol>
+      </div>
+      <div role="tabpanel" id="day-2" aria-labelledby="tab-2" tabindex="0" hidden>
+        <ol class="tt">
+          <li><span class="t">07:00–08:00</span><span>기상 및 세면</span></li>
+          <li><span class="t">08:00–10:00</span><span>조별 모임 · 아침 식사</span></li>
+          <li><span class="t">10:00–12:00</span><span class="k">전체특강</span></li>
+          <li><span class="t">12:00–14:00</span><span>점심 식사</span></li>
+          <li><span class="t">14:00–17:00</span><span class="k">오후 PG</span></li>
+          <li><span class="t">17:00–19:00</span><span>저녁 식사</span></li>
+          <li><span class="t">19:00–23:00</span><span class="k">저녁 경건회</span></li>
+          <li><span class="t">23:00</span><span>정기대회</span></li>
+          <li><span class="t">00:00</span><span>세면 및 취침</span></li>
+        </ol>
+      </div>
+      <div role="tabpanel" id="day-3" aria-labelledby="tab-3" tabindex="0" hidden>
+        <ol class="tt">
+          <li><span class="t">07:00–08:00</span><span>기상 및 세면</span></li>
+          <li><span class="t">08:00–10:00</span><span>조별 모임 · 아침 식사</span></li>
+          <li><span class="t">10:00–12:00</span><span class="k">선택특강</span></li>
+          <li><span class="t">12:00–14:00</span><span>점심 식사</span></li>
+          <li><span class="t">14:00–16:00</span><span class="k">오후 PG</span></li>
+          <li><span class="t">16:00–18:00</span><span>저녁 식사</span></li>
+          <li><span class="t">18:00–22:00</span><span class="k">저녁 경건회</span></li>
+          <li><span class="t">22:00–</span><span>교회별 모임 <span class="muted small">(약 1시간 15분)</span></span></li>
+          <li><span class="t">23:00 이후</span><span>세면 및 취침</span></li>
+        </ol>
+      </div>
+      <div role="tabpanel" id="day-4" aria-labelledby="tab-4" tabindex="0" hidden>
+        <ol class="tt">
+          <li><span class="t">07:30–08:40</span><span>기상 및 세면 · 짐싸기</span></li>
+          <li><span class="t">09:00–10:00</span><span>조별 모임 · 아침 식사</span></li>
+          <li><span class="t">11:00–12:50</span><span><span class="k">폐회 경건회</span><span class="muted small" style="display:block;line-height:1.5;margin-top:2px">찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</span></span></li>
+          <li><span class="t">13:00–14:00</span><span>점심 식사</span></li>
+          <li><span class="t">14:00 이후</span><span>귀가 <span class="muted small">(점심 식사 후 집으로)</span></span></li>
+        </ol>
+      </div>
+    </div>
+    <p class="foot">현장 사정에 따라 시간이 조금 바뀔 수 있어요.</p>
+  </div>
+</section>
+
+<!-- ================= 7. 입회 안내 ================= -->
+<section class="sec" id="join" aria-labelledby="join-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="strip" id="join-h">입회 안내</h2>
+      <p class="sec-sub">입회는 <b>교회 단위</b>예요. 각 교회 교역자님(또는 담당 교사)이 원서를 작성해 보내요.</p></div>
+
+    <ul class="fees rv" aria-label="입회비">
+      <li><span class="n">선입회</span><span class="p">11만 5천원</span><span class="s">~1. 19(화)</span></li>
+      <li><span class="n">당일입회</span><span class="p">13만 5천원</span><span class="s">1. 20(수)부터</span></li>
+      <li><span class="n">미래자립교회</span><span class="p">8만원</span><span class="s">&nbsp;</span></li>
+    </ul>
+    <p class="foot">※ 교사·교역자도 같은 금액이에요. 선입회는 선착순 550명까지예요.</p>
+
+    <div class="card paper period rv">
+      <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+      <div>
+        <h3>선입회 기간</h3>
+        <p><b>2026. 12. 29(화) – 2027. 1. 19(화)</b></p>
+        <p class="small"><span class="warn">1월 20일부터 26일까지</span> 입회는 모두 당일입회(13만 5천원)로 처리돼요.</p>
+      </div>
+    </div>
+
+    <!-- STEP 1 -->
+    <article class="card step rv" aria-labelledby="s1-h">
+      <span class="step-badge" aria-hidden="true">STEP 1</span>
+      <h3 id="s1-h"><span class="sr-only">STEP 1 </span>사무입회</h3>
+      <ol class="substeps">
+        <li>
+          <h4>입회원서를 내려받아요</h4>
+          <div class="btns full">
+            <a class="btn" href="files/apply-form.xlsx" download="제69회 경남지방S.F.C. 겨울중고생대회 OO교회 사무입회(O명).xlsx">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>엑셀 원서 (.xlsx)</a>
+            <a class="btn ghost" href="files/apply-form.hwp" download="제69회 경남지방S.F.C. 겨울중고생대회 OO교회 사무입회(O명).hwp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>한글 원서 (.hwp)</a>
+          </div>
+        </li>
+        <li>
+          <h4>유의사항을 확인하며 작성해요</h4>
+          <details class="rules">
+            <summary>작성 유의사항 7가지 보기</summary>
+            <ol>
+              <li>정기대회를 참석할 교회 대표 운동원은 1번에 기입해 주세요.</li>
+              <li>기수단 대표 운동원은 2번에 기입해 주세요.</li>
+              <li>정기대회 참석 운동원과 기수단 대표 운동원이 같으면 2번은 비워 주세요.</li>
+              <li>폐회경건회에 참석하지 않는 교회는 2번을 비워 주세요.</li>
+              <li>휴대폰을 소지하는 운동원이 있으면 비고란에 적어 주세요. (비상연락에 한해 허가, 입회 때 휴대폰 확인증을 받은 운동원만. 최소 인원 소지를 권해요.)</li>
+              <li>특이질환 등 본부가 알아야 할 건강 사항은 비고란에 적어 주세요.</li>
+              <li>학년은 <b>2027년 기준</b>으로 적어 주세요.</li>
+            </ol>
+          </details>
+        </li>
+        <li>
+          <h4>파일 이름을 바꿔서 메일로 보내요</h4>
+          <p>형식 <span class="muted small">(인원은 운동원+교사/교역자 총합)</span></p>
+          <code class="code">제69회 경남지방S.F.C. 겨울중고생대회 OO교회 사무입회(O명)</code>
+          <p class="small muted">예) 운동원 5명, 교사 1명, 교역자 2명인 경남교회 → 제69회 경남지방S.F.C. 겨울중고생대회 경남교회 사무입회(8명)</p>
+
+          <div class="helper">
+            <p class="h-title">✏️ 파일 이름 도우미</p>
+            <label class="field"><span>교회 이름</span><input id="h-church" type="text" inputmode="text" autocomplete="off" maxlength="30" placeholder="예) 경남교회"></label>
+            <div class="nums">
+              <label class="field"><span>운동원</span><input id="h-st" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="0"></label>
+              <label class="field"><span>교사</span><input id="h-tc" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="0"></label>
+              <label class="field"><span>교역자</span><input id="h-pa" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="0"></label>
+            </div>
+            <p class="total" aria-live="polite">총 <span id="h-total">0</span>명</p>
+            <p class="preview-l" id="h-prev-l">파일 이름 미리보기</p>
+            <output class="code" id="h-name" for="h-church h-st h-tc h-pa" aria-labelledby="h-prev-l">제69회 경남지방S.F.C. 겨울중고생대회 OO교회 사무입회(O명)</output>
+            <div class="btns full">
+              <button type="button" class="btn soft sm" id="h-copy">파일 이름 복사</button>
+              <a class="btn sm" id="h-mail" href="mailto:gn_sfc@naver.com">메일 쓰기</a>
+            </div>
+            <p class="small muted" style="margin:8px 0 0">메일 앱이 열리면 제목은 자동으로 들어가요. <b>원서 파일 첨부는 직접</b> 해 주세요.</p>
+          </div>
+
+          <p style="margin-top:12px">받는 주소</p>
+          <div class="addr-row"><span class="v">gn_sfc@naver.com</span><button type="button" class="btn ghost sm" data-copy="gn_sfc@naver.com" data-msg="메일 주소를 복사했어요">주소 복사</button></div>
+        </li>
+        <li>
+          <h4>사무부장에게 문자를 보내요</h4>
+          <p>메일을 보낸 뒤 <b>사무부장 박가은(<span class="nw">010-6822-6747</span>)</b>에게 교회 이름과 함께 문자를 보내 주세요.</p>
+          <a class="btn" id="sms-office" data-num="01068226747" href="sms:01068226747">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>사무부장에게 문자 보내기</a>
+          <p class="small muted" style="margin-top:6px" id="sms-office-prev"></p>
+        </li>
+      </ol>
+    </article>
+
+    <!-- STEP 2 -->
+    <article class="card step two rv" aria-labelledby="s2-h">
+      <span class="step-badge" aria-hidden="true">STEP 2</span>
+      <h3 id="s2-h"><span class="sr-only">STEP 2 </span>재정입회</h3>
+      <ol class="substeps">
+        <li>
+          <h4>인원 수대로 송금해요</h4>
+          <div class="acct">
+            <span class="bank">농협</span>
+            <span class="no">351-1178-3528-93</span>
+            <span class="holder">예금주 경남창원지부학생신앙운동SFC</span>
+            <div class="btns" style="margin-top:8px">
+              <button type="button" class="btn soft sm" data-copy="351-1178-3528-93" data-msg="계좌번호를 복사했어요">계좌번호 복사</button>
+              <button type="button" class="btn ghost sm" data-copy="3511178352893" data-msg="계좌번호(숫자만)를 복사했어요">숫자만 복사</button>
+            </div>
+          </div>
+          <p><mark>입금자명은 <b>교회 이름</b>으로</mark> 해 주세요.</p>
+
+          <div class="helper">
+            <p class="h-title">🧮 입회비 계산 (선택)</p>
+            <fieldset class="rates">
+              <legend>입회비 종류</legend>
+              <label><input type="radio" name="rate" value="115000" checked><span>선입회 11만 5천원</span></label>
+              <label><input type="radio" name="rate" value="135000"><span>당일입회 13만 5천원</span></label>
+              <label><input type="radio" name="rate" value="80000"><span>미래자립교회 8만원</span></label>
+            </fieldset>
+            <label class="field"><span>인원 (교사·교역자 포함)</span><input id="f-n" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="0"></label>
+            <p class="sum" aria-live="polite"><span id="f-sum">0원</span><small id="f-desc">인원을 입력해 주세요</small></p>
+          </div>
+        </li>
+        <li>
+          <h4>재정부장에게 문자를 보내요</h4>
+          <p>입금 후 <b>재정부장 이지윤(<span class="nw">010-2394-4869</span>)</b>에게 교회 이름과 함께 문자를 보내 주세요.</p>
+          <a class="btn" id="sms-fin" data-num="01023944869" href="sms:01023944869">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>재정부장에게 문자 보내기</a>
+          <p class="small muted" style="margin-top:6px" id="sms-fin-prev"></p>
+        </li>
+      </ol>
+    </article>
+
+    <article class="card tilt-l rv">
+      <span class="tape t3" aria-hidden="true"></span>
+      <h3>환불 · 변경</h3>
+      <ul class="dots">
+        <li><span class="warn">1월 19일(화)까지</span> 요청하면 100% 환불해 드려요. 그 이후에는 준비비를 제외한 85,000원을 환불해 드려요.</li>
+        <li>당일 대체입회가 가능해요.</li>
+      </ul>
+    </article>
+    <p class="foot">원문 안내: <a href="https://cafe.naver.com/gnsfc/6" target="_blank" rel="noopener">경남지방 SFC 네이버 카페 공지<span class="sr-only"> (새 창)</span> ↗</a></p>
+  </div>
+</section>
+
+<!-- ================= 8. 당일 입회 & 생활 안내 ================= -->
+<section class="sec guide" id="guide" aria-labelledby="guide-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="strip" id="guide-h">당일 입회 &amp; 생활 안내</h2></div>
+
+    <article class="card rv">
+      <span class="tape" aria-hidden="true"></span>
+      <h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>당일 도착하면</h3>
+      <ul class="dots">
+        <li>입회 장소는 숙소(로뎀관) 2층 휴게실이에요.</li>
+        <li>입회는 <span class="warn">27일(수) 13시 40분에 마감</span>돼요. 꼭 시간을 지켜 주세요.</li>
+        <li>교회 차량은 준비위원 안내에 따라 학교 대운동장에 주차해 주세요.</li>
+        <li>도착하면 입회 대표자는 입회처로, 나머지 인원은 숙소(로뎀관) 1층 로비에서 기다려 주세요.</li>
+        <li>13시 40분 이후 도착한 교회는 본부(예음관 201 강의실)로 와서 입회해 주세요.</li>
+      </ul>
+    </article>
+
+    <article class="card tilt-r rv">
+      <h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>준비물</h3>
+      <ul class="items">
+        <li>성경</li><li>필기구</li><li>여벌 옷</li><li>운동화</li><li>텀블러</li><li>침구류</li><li>세면도구</li>
+      </ul>
+      <p class="small"><span class="warn">침구류는 제공되지 않아요.</span></p>
+    </article>
+
+    <article class="card rv">
+      <span class="tape t3" aria-hidden="true"></span>
+      <h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-6h4v6"/></svg></span>생활 안내</h3>
+      <ul class="dots">
+        <li>수련회 기간 동안 운동원들의 전자기기를 수거해요. 연락은 상주하는 담당 교역자분을 통하거나, 휴대폰 허가증을 발급받아 사용해 주세요.</li>
+        <li>원칙적으로 외출은 불가능해요. 꼭 필요하면 교역자님이 운동원과 상의한 뒤 본부에 알리고 외출증을 받아 가세요.</li>
+        <li>기숙사 카드키는 방마다 1개, 각 방 보관함에 있어요. <span class="warn">분실하면 재발급 비용을 교회에서 부담</span>해야 해요.</li>
+        <li>고신대학교 기숙사 특성상 숙소에서는 간단한 간식(과자·음료)만 먹을 수 있어요.</li>
+        <li>모든 숙소는 4인 1실이에요(상황에 따라 5인 1실).</li>
+      </ul>
+    </article>
+
+    <article class="card tilt-l rv">
+      <h3><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg></span>교회별 모임</h3>
+      <ul class="dots">
+        <li>셋째 날(29일, 금) 저녁 경건회 이후 약 1시간 15분 동안 진행해요.</li>
+        <li>간식은 교회에서 준비해 주세요. 교회별 모임에 참석하기 어려운 교회는 본부에서 따로 간식을 제공하려 하니 미리 연락해 주세요.</li>
+        <li>교역자·교사는 안전 문제로 경건회 시간에 주집회장 입장이 제한될 수 있어요. 기도회 시간에 뒤쪽 문으로 입장해 운동원들을 위해 기도해 주세요.</li>
+        <li>교회별 모임 시간 외에는 간식 반입이 안 돼요. 간식을 드신 뒤에는 준비위원의 안내에 따라 분리수거를 부탁드려요.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ================= 9. 오시는 길 ================= -->
+<section class="sec" id="map" aria-labelledby="map-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="strip" id="map-h">오시는 길</h2></div>
+    <article class="card paper place rv">
+      <span class="tape t2" aria-hidden="true"></span>
+      <p class="nm">고신대학교 영도캠퍼스</p>
+      <p class="ad">부산광역시 영도구 와치로 194</p>
+      <div class="btns full">
+        <a class="btn" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%98%81%EB%8F%84%EA%B5%AC%20%EC%99%80%EC%B9%98%EB%A1%9C%20194" target="_blank" rel="noopener">네이버 지도<span class="sr-only"> (새 창)</span></a>
+        <a class="btn" href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%20%EC%98%81%EB%8F%84%EA%B5%AC%20%EC%99%80%EC%B9%98%EB%A1%9C%20194" target="_blank" rel="noopener">카카오맵<span class="sr-only"> (새 창)</span></a>
+        <button type="button" class="btn ghost" data-copy="부산광역시 영도구 와치로 194" data-msg="주소를 복사했어요">주소 복사</button>
+      </div>
+      <ul class="spots">
+        <li><b>입회</b><span>로뎀관 2층 휴게실</span></li>
+        <li><b>대기</b><span>로뎀관 1층 로비</span></li>
+        <li><b>본부</b><span>예음관 201 강의실</span></li>
+        <li><b>주차</b><span>대운동장</span></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ================= 10. 기도제목 ================= -->
+<section class="sec pray" id="pray" aria-labelledby="pray-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="pray-h"><img class="lbl" src="img/label-pray.webp" width="700" height="170" alt="기도제목" loading="lazy"></h2></div>
+    <article class="card rv">
+      <span class="no" aria-hidden="true">01</span>
+      <h3>중고생대회를 위해 기도해주세요.</h3>
+      <ul>
+        <li>제69회 경남지방S.F.C. 중고생대회의 모든 과정을 하나님께서 주관하여 주시고 하나님만 영광 받으시며, 하나님만이 드러나는 중고생 대회가 되게 하소서.</li>
+        <li>대회가 진행되는 모든 과정 가운데 안전을 지켜주셔서 은혜 가운데 진행되도록 인도하소서.</li>
+      </ul>
+    </article>
+    <article class="card tilt-r rv" style="margin-top:30px">
+      <span class="no" aria-hidden="true">02</span>
+      <h3>강사를 위해 기도해주세요.</h3>
+      <ul>
+        <li>말씀을 전하시는 우병훈 목사님께 영육간의 강건함을 허락하셔서 바른 말씀이 증거되게 하소서</li>
+        <li>전체특강과 선택특강을 맡으신 강사님들께 지혜와 능력을 더하셔서 모든 운동원들이 하나님의 말씀을 바르게 알고 말씀에 순종하는 삶을 살아갈 수 있도록 도와주소서.</li>
+        <li>찬양팀, 준비위원 등 모든 섬김 가운데 섬김의 기쁨을 허락해주셔서 이들을 통해 그리스도의 사랑이 드러나게 하소서.</li>
+      </ul>
+    </article>
+    <article class="card tilt-l rv" style="margin-top:30px">
+      <span class="no" aria-hidden="true">03</span>
+      <h3>운동원들과 교회를 위해 기도해주세요.</h3>
+      <ul>
+        <li>경남지방SFC 운동원들이 중고생대회를 통해 하나님을 인격적으로 만나고, 하나님과의 교제를 누리며 살아가게 하소서.</li>
+        <li>세상의 분주함 속에 지쳐있는 이들이 살아 있고 역사하시는 하나님의 말씀으로 새 힘을 얻어 믿음 위에 굳게 서게 하소서.</li>
+        <li>경남지방에 속한 개체교회가 하나님의 말씀으로 회복되어 서로 사랑함으로 하나되게 하소서.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ================= 11. 문의 ================= -->
+<section class="sec" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="strip" id="contact-h">문의</h2></div>
+    <article class="card paper rv">
+      <span class="tape" aria-hidden="true"></span>
+      <ul class="contacts">
+        <li><div><span class="r">대회장</span><span class="nm">성정민</span><span class="ph">010-2258-2761</span></div><a class="btn ghost sm" href="tel:010-2258-2761" aria-label="대회장 성정민에게 전화">전화</a></li>
+        <li><div><span class="r">총무부장</span><span class="nm">김예은</span><span class="ph">010-3834-1813</span></div><a class="btn ghost sm" href="tel:010-3834-1813" aria-label="총무부장 김예은에게 전화">전화</a></li>
+        <li><div><span class="r">간사</span><span class="nm">신승영</span><span class="ph">010-5825-7662</span></div><a class="btn ghost sm" href="tel:010-5825-7662" aria-label="간사 신승영에게 전화">전화</a></li>
+        <li><div><span class="r">사무입회 문의 · 사무부장</span><span class="nm">박가은</span><span class="ph">010-6822-6747</span></div><a class="btn ghost sm" href="tel:010-6822-6747" aria-label="사무부장 박가은에게 전화">전화</a></li>
+        <li><div><span class="r">재정입회 문의 · 재정부장</span><span class="nm">이지윤</span><span class="ph">010-2394-4869</span></div><a class="btn ghost sm" href="tel:010-2394-4869" aria-label="재정부장 이지윤에게 전화">전화</a></li>
+      </ul>
+    </article>
+    <div class="btns full rv">
+      <a class="btn ghost" href="mailto:gn_sfc@naver.com" aria-label="메일 보내기 (gn_sfc@naver.com)">메일 보내기</a>
+      <a class="btn ghost" href="https://cafe.naver.com/gnsfc" target="_blank" rel="noopener">네이버 카페<span class="sr-only"> (새 창)</span></a>
+      <button type="button" class="btn" id="share">이 페이지 공유하기</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 12. 푸터 ================= -->
+<footer>
+  <img src="img/sfc-logo.webp" width="500" height="124" alt="학생신앙운동 SFC" loading="lazy">
+  <p>경남지방학생신앙운동 · 제69회 경남지방SFC 겨울중고생대회</p>
+</footer>
+
+<a class="btn cta" id="cta" href="#join" aria-hidden="true" tabindex="-1">입회 안내 보기</a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===== 설정 (여기만 고치면 돼요) ===== */
+var ELECTIVE_FORM_URL = ""; // TODO: 구글폼 링크 — 링크가 나오면 따옴표 안에 붙여 넣으세요.
+var ELECTIVE_OPEN_AT = Date.parse("2027-01-25T08:00:00+09:00"); // 선택특강 신청 시작 시각(KST)
+
+(function(){
+  'use strict';
+  var doc = document.documentElement;
+  doc.classList.add('js');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  /* ---------- KST 날짜 ---------- */
+  // 기기 시간대와 무관하게 한국시간(UTC+9) 기준의 '오늘'을 일 단위 숫자로 계산.
+  // 테스트용: ?now=2027-01-25T08:01:00%2B09:00 (현재 시각 흉내, 시간은 계속 흘러감)
+  //          ?today=2027-01-20 (그 날짜의 현재 시각으로 흉내, ?now= 가 있으면 ?now= 우선)
+  var params = new URLSearchParams(location.search);
+  var nowOffset = 0;
+  (function(){
+    var fake = NaN, qd;
+    if (params.get('now')) fake = Date.parse(params.get('now'));          // ?now= 가 우선
+    if (!isFinite(fake) && (qd = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(params.get('today') || ''))){
+      // ?today= : 그 날짜(KST)의 지금 시각으로 흉내
+      var k = new Date(Date.now() + 9 * 3600e3);
+      var tod = ((k.getUTCHours() * 60 + k.getUTCMinutes()) * 60 + k.getUTCSeconds()) * 1000;
+      fake = Date.UTC(+qd[1], +qd[2] - 1, +qd[3]) - 9 * 3600e3 + tod;
+    }
+    if (isFinite(fake)) nowOffset = fake - Date.now();
+  })();
+  function now(){ return Date.now() + nowOffset; }
+  function dayNum(y, m, d){ return Math.floor(Date.UTC(y, m - 1, d) / 864e5); }
+  function kstDay(ms){
+    var k = new Date(ms + 9 * 3600e3);
+    return dayNum(k.getUTCFullYear(), k.getUTCMonth() + 1, k.getUTCDate());
+  }
+  function todayKST(){ return kstDay(now()); }
+  var T = todayKST();
+  var PRE_START = dayNum(2026,12,29), PRE_END = dayNum(2027,1,19),
+      EV_START = dayNum(2027,1,27), EV_END = dayNum(2027,1,30);
+
+  var dd = $('#dday');
+  if (dd){
+    var txt;
+    if (T < PRE_START) txt = '선입회 시작 D-' + (PRE_START - T);
+    else if (T <= PRE_END) txt = (T === PRE_END) ? '선입회 마감 D-DAY' : '선입회 마감 D-' + (PRE_END - T);
+    else if (T < EV_START) txt = '대회 D-' + (EV_START - T) + ' · 지금은 당일입회(13만 5천원)';
+    else if (T <= EV_END) txt = '대회 ' + (T - EV_START + 1) + '일째';
+    else txt = '함께해 주셔서 감사합니다';
+    dd.textContent = txt;
+  }
+
+  /* ---------- 선택특강 신청 버튼 (시간 잠금) ---------- */
+  var eBtn = $('#elective-btn'), eLeft = $('#elective-left'), eTimer = null;
+  function updateElective(){
+    if (!eBtn) return;
+    var t = now(), url = (ELECTIVE_FORM_URL || '').trim();
+    var open = isFinite(ELECTIVE_OPEN_AT) && t >= ELECTIVE_OPEN_AT;
+    if (open && url){
+      eBtn.textContent = '선택특강 신청하기 (선착순)';
+      eBtn.href = url; eBtn.target = '_blank'; eBtn.rel = 'noopener';
+      eBtn.removeAttribute('aria-disabled'); eBtn.removeAttribute('role'); eBtn.removeAttribute('tabindex');
+      eBtn.setAttribute('aria-label', '선택특강 신청하기 (선착순, 새 창)');
+      eLeft.textContent = '';
+      if (eTimer){ clearInterval(eTimer); eTimer = null; }
+      return;
+    }
+    eBtn.removeAttribute('href'); eBtn.removeAttribute('target'); eBtn.removeAttribute('aria-label');
+    eBtn.setAttribute('role', 'link'); eBtn.setAttribute('aria-disabled', 'true'); eBtn.tabIndex = 0;
+    if (open){
+      eBtn.textContent = '신청 링크 준비 중이에요';
+      eLeft.textContent = '';
+    } else {
+      eBtn.textContent = '1월 25일(월) 오전 8시에 열려요';
+      var days = kstDay(ELECTIVE_OPEN_AT) - kstDay(t);
+      if (days > 0) eLeft.textContent = '신청 시작까지 D-' + days;
+      else {
+        var mins = Math.ceil((ELECTIVE_OPEN_AT - t) / 60000), h = Math.floor(mins / 60), m = mins % 60;
+        eLeft.textContent = '신청 시작까지 ' + (h ? h + '시간 ' : '') + m + '분';
+      }
+    }
+  }
+  if (eBtn){
+    eBtn.addEventListener('click', function(e){
+      if (eBtn.getAttribute('aria-disabled') === 'true'){ e.preventDefault(); toast(eBtn.textContent); }
+    });
+    updateElective();
+    eTimer = setInterval(updateElective, 30000); // 열어 둔 채 8시가 지나도 새로고침 없이 열리도록
+  }
+
+  /* ---------- 토스트 & 복사 ---------- */
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta);
+    ta.select(); ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copy(text, msg){
+    var done = function(){ toast(msg || '복사했어요'); };
+    var fail = function(){ fallbackCopy(text) ? done() : toast('복사하지 못했어요. 길게 눌러 직접 복사해 주세요.'); };
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(done, fail);
+    } else fail();
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-copy]');
+    if (b) copy(b.getAttribute('data-copy'), b.getAttribute('data-msg'));
+  });
+
+  /* ---------- 파일명 / 문자 / 메일 도우미 ---------- */
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function smsHref(num, body){ return 'sms:' + num + (isIOS ? '?&body=' : '?body=') + encodeURIComponent(body); }
+  // 인원: 0–999 정수로 정리 (음수→0, 소수→버림, 999 초과→999)
+  var MAX_N = 999;
+  function clampN(raw){ var v = Math.floor(parseFloat(raw)); return isFinite(v) ? Math.min(MAX_N, Math.max(0, v)) : 0; }
+  function n(id){ return clampN($(id).value); }
+  function normalizeCount(el){
+    if (el.value === '') return;
+    var v = clampN(el.value);
+    if (String(v) !== el.value){ el.value = v; toast('인원은 0–999 사이의 정수로 입력해 주세요'); }
+  }
+  // 교회 이름: 파일 이름에 쓸 수 없는 문자(\ / : * ? " < > |) 제거, 30자 제한
+  var BAD_CHARS = /[\\\/:*?"<>|]/g, MAX_CHURCH = 30;
+  function cleanChurch(v){ return v.replace(BAD_CHARS, '').replace(/\s+/g, ' ').trim().slice(0, MAX_CHURCH).trim(); }
+  function won(x){ return x.toLocaleString('ko-KR') + '원'; }
+
+  var feeInput = $('#f-n'), feeTouched = false;
+  function church(){ return cleanChurch($('#h-church').value); }
+  function fileName(){
+    var total = n('#h-st') + n('#h-tc') + n('#h-pa');
+    return '제69회 경남지방S.F.C. 겨울중고생대회 ' + (church() || 'OO교회') + ' 사무입회(' + (total || 'O') + '명)';
+  }
+  function updateHelper(){
+    var total = n('#h-st') + n('#h-tc') + n('#h-pa');
+    var name = fileName();
+    $('#h-total').textContent = total;
+    $('#h-name').textContent = name;
+    $('#h-mail').href = 'mailto:gn_sfc@naver.com?subject=' + encodeURIComponent(name);
+    var c = church() || 'OO교회';
+    var b1 = '[겨울중고생대회 사무입회] ' + c + ' 원서 메일 보냈습니다.';
+    var so = $('#sms-office'); so.href = smsHref(so.getAttribute('data-num'), b1);
+    $('#sms-office-prev').textContent = '문자 내용: ' + b1;
+    if (!feeTouched) feeInput.value = total || '';
+    updateFee();
+  }
+  function rate(){ var r = $('input[name="rate"]:checked'); return r ? +r.value : 115000; }
+  function updateFee(){
+    var people = n('#f-n'), r = rate(), sum = people * r;
+    $('#f-sum').textContent = won(sum);
+    $('#f-desc').textContent = people ? (people + '명 × ' + won(r)) : '인원을 입력해 주세요';
+    var c = church() || 'OO교회';
+    var b2 = '[겨울중고생대회 재정입회] ' + c + (people ? ' ' + people + '명 ' + won(sum) : '') + ' 입금했습니다.';
+    var sf = $('#sms-fin'); sf.href = smsHref(sf.getAttribute('data-num'), b2);
+    $('#sms-fin-prev').textContent = '문자 내용: ' + b2;
+  }
+  ['#h-church','#h-st','#h-tc','#h-pa'].forEach(function(id){ $(id).addEventListener('input', updateHelper); });
+  feeInput.addEventListener('input', function(){ feeTouched = true; updateFee(); });
+  ['#h-st','#h-tc','#h-pa','#f-n'].forEach(function(id){
+    $(id).addEventListener('change', function(){ normalizeCount(this); id === '#f-n' ? updateFee() : updateHelper(); });
+  });
+  $('#h-church').addEventListener('change', function(){
+    var v = cleanChurch(this.value);
+    if (v !== this.value.trim()){ this.value = v; toast('파일 이름에 쓸 수 없는 문자는 빼고 넣었어요'); }
+    updateHelper();
+  });
+  $$('input[name="rate"]').forEach(function(r){ r.addEventListener('change', updateFee); });
+  // 선입회 기간이 지나면 기본 요율을 당일입회로
+  if (T > PRE_END){ var r2 = $('input[name="rate"][value="135000"]'); if (r2) r2.checked = true; }
+  $('#h-copy').addEventListener('click', function(){ copy(fileName(), '파일 이름을 복사했어요'); });
+  updateHelper();
+
+  /* ---------- 시간표 탭 ---------- */
+  var tabs = $$('[role="tab"]');
+  function select(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ select(t); });
+    t.addEventListener('keydown', function(e){
+      var j = null;
+      if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') j = 0;
+      else if (e.key === 'End') j = tabs.length - 1;
+      if (j !== null){ e.preventDefault(); select(tabs[j], true); }
+    });
+    var p = t.getAttribute('data-date').split('-');
+    if (dayNum(+p[0], +p[1], +p[2]) === T){
+      t.querySelector('span').insertAdjacentHTML('beforeend', ' <em class="today">오늘</em>');
+      select(t);
+    }
+  });
+
+  /* ---------- 공유 ---------- */
+  $('#share').addEventListener('click', function(){
+    var data = { title: document.title, text: '제69회 경남지방SFC 겨울중고생대회 · 흩어진 성도여, 연합하여 교회로', url: location.href.split('#')[0] };
+    if (navigator.share){
+      navigator.share(data).catch(function(err){ if (err && err.name !== 'AbortError') copy(data.url, '링크를 복사했어요'); });
+    } else copy(data.url, '링크를 복사했어요');
+  });
+
+  /* ---------- 스크롤 등장 / 내비 활성 / 하단 CTA ---------- */
+  var rv = $$('.rv');
+  if (!('IntersectionObserver' in window) || reduce){
+    rv.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    rv.forEach(function(el){ io.observe(el); });
+    window.addEventListener('beforeprint', function(){ rv.forEach(function(el){ el.classList.add('in'); }); });
+  }
+
+  var chipsBox = $('#chips');
+  var chipLinks = $$('#chips a');
+  function setActive(id){
+    chipLinks.forEach(function(a){
+      var on = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('on', on);
+      if (on){
+        a.setAttribute('aria-current', 'true');
+        var left = a.parentNode.offsetLeft - (chipsBox.clientWidth - a.offsetWidth) / 2;
+        chipsBox.scrollTo ? chipsBox.scrollTo({ left: left, behavior: reduce ? 'auto' : 'smooth' }) : (chipsBox.scrollLeft = left);
+      } else a.removeAttribute('aria-current');
+    });
+  }
+  var cta = $('#cta'), heroVisible = true, joinVisible = false, ttVisible = false;
+  function updateCta(){
+    var show = !heroVisible && !joinVisible && !ttVisible;
+    cta.classList.toggle('show', show);
+    cta.setAttribute('aria-hidden', show ? 'false' : 'true');
+    cta.tabIndex = show ? 0 : -1;
+  }
+  if ('IntersectionObserver' in window){
+    var secIO = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) setActive(e.target.id); });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    $$('main section[id]').forEach(function(s){ secIO.observe(s); });
+    new IntersectionObserver(function(es){ heroVisible = es[0].isIntersecting; updateCta(); }).observe($('#top'));
+    new IntersectionObserver(function(es){ joinVisible = es[0].isIntersecting; updateCta(); }).observe($('#join'));
+    new IntersectionObserver(function(es){ ttVisible = es[0].isIntersecting; updateCta(); }).observe($('#timetable'));
+  }
+
+  /* ---------- 해시 딥링크 보정 ---------- */
+  // 폰트·이미지 로드 후 위치가 조금 밀릴 수 있어, 첫 로드 시 해시가 있으면 한 번 더 맞춰 줘요(해시는 그대로 유지).
+  var target = null;
+  if (location.hash.length > 1){
+    try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch(e) {}
+  }
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      if (target) target.scrollIntoView({ block: 'start', behavior: 'instant' });
+      doc.classList.add('smooth');
+    }, 60);
+  });
+})();
+</script>
+</body>
+</html>
