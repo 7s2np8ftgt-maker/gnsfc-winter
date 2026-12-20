@@ -653,7 +653,7 @@ footer p{margin:0}
           <li><b>예비대</b>김규리 간사 (경남창원지부SFC)</li>
         </ul>
         <p class="callout"><b>선택특강은 1월 25일(월) 오전 8시에 구글폼을 통해 선착순으로 신청받아요.</b></p>
-        <!-- TODO: 구글폼 링크 → 아래 <script> 맨 위 ELECTIVE_FORM_URL 에 넣으면 시각이 되면 자동으로 버튼이 열려요. -->
+        <!-- 구글폼 링크는 아래 <script> 맨 위 ELECTIVE_FORM_URL. 1/25 08:00(KST)에 버튼이 자동으로 열려요. -->
         <div class="elective">
           <a class="btn" id="elective-btn" role="link" aria-disabled="true" aria-describedby="elective-left">1월 25일(월) 오전 8시에 열려요</a>
           <span class="left" id="elective-left" aria-live="polite"></span>
@@ -1123,7 +1123,7 @@ footer p{margin:0}
 
 <script>
 /* ===== 설정 (여기만 고치면 돼요) ===== */
-var ELECTIVE_FORM_URL = ""; // TODO: 구글폼 링크 — 링크가 나오면 따옴표 안에 붙여 넣으세요.
+var ELECTIVE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScCqyJ-DnGZQSVS5ANYURTpcGeBTmNeoNY_mghT1sYJ_nms5g/viewform"; // 선택특강 구글폼(응답을 닫아 두면 구글이 마감 화면을 보여줘요)
 var ELECTIVE_OPEN_AT = Date.parse("2027-01-25T08:00:00+09:00"); // 선택특강 신청 시작 시각(KST)
 
 (function(){
