@@ -111,8 +111,8 @@ section.sec{padding:56px 0 8px;scroll-margin-top:calc(var(--nav-h) + 8px)}
 .tape.t0{background-image:url(img/tape0.webp);width:44px;height:40px;left:12px;margin:0;top:-16px;transform:rotate(4deg)}
 .tape.t2{background-image:url(img/tape2.webp)}
 .tape.t3{background-image:url(img/tape3.webp);left:auto;right:14px;margin:0;transform:rotate(6deg)}
-.card h3,.card h4{margin:0 0 6px;font-size:19px;color:var(--navy);line-height:1.4}
-.card p{margin:0 0 10px} .card p:last-child{margin-bottom:0}
+.card h3,.card h4{margin:0 0 8px;font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.35}
+.card p{margin:0 0 10px;font-size:15.5px} .card p:last-child{margin-bottom:0}
 .muted{color:var(--muted)}
 .nw{white-space:nowrap}
 .small{font-size:14px}
@@ -226,7 +226,7 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 @media (prefers-reduced-motion:reduce){.snow{display:none}}
 
 /* ---------- 주제 해설 ---------- */
-.essay h3{font-size:18px;margin:22px 0 8px;color:var(--navy)}
+.essay h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:24px 0 8px;color:var(--navy)}
 .essay h3:first-child{margin-top:0}
 .essay p{margin:0 0 12px;text-align:justify}
 .essay details summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;
@@ -260,7 +260,7 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .pg li b{display:block;color:var(--navy)}
 .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mini .card{padding:16px 14px}
-.mini .card h3{font-size:16.5px}
+.mini .card h3{font-size:18px}
 .mini .card p{font-size:14.5px}
 .with-av{display:flex;align-items:center;gap:8px}
 .mini .with-av{flex-direction:column;align-items:flex-start;gap:6px}
@@ -272,17 +272,17 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .main-sp{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
 .main-sp img{width:120px;height:auto;border-radius:4px;box-shadow:0 4px 12px -4px rgba(0,0,0,.3);transform:rotate(-2deg);border:5px solid #fff}
 .main-sp .role{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--navy);border-radius:6px;padding:2px 8px;margin-bottom:6px}
-.main-sp h3{font-size:22px;margin:0}
+.main-sp h3{font-size:24px;margin:0}
 .main-sp p{margin:4px 0 0;font-size:15px}
 @media (min-width:480px){.main-sp{grid-template-columns:150px 1fr}.main-sp img{width:150px}}
-.sp-group{margin:26px 0 10px;font-size:17px;color:var(--navy);display:flex;align-items:center;gap:8px}
+.sp-group{margin:28px 0 12px;font-size:19px;font-weight:800;letter-spacing:-.02em;color:var(--navy);display:flex;align-items:center;gap:8px}
 .sp-group::after{content:"";flex:1;height:1px;background:rgba(44,62,102,.22)}
 .sp-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 @media (min-width:520px){.sp-grid{grid-template-columns:repeat(3,1fr)}}
 .sp{background:var(--ivory);border-radius:6px;box-shadow:var(--shadow);padding:16px 10px 14px;text-align:center}
 .sp img{width:84px;height:84px;border-radius:50%;margin:0 auto 8px;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(44,62,102,.25)}
 .sp .tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--navy);background:var(--pink-l);border-radius:999px;padding:1px 10px;margin-bottom:4px}
-.sp .nm{display:block;font-weight:800;font-size:16px;color:var(--ink)}
+.sp .nm{display:block;font-weight:800;font-size:17px;color:var(--ink)}
 .sp .org{display:block;font-size:13.5px;color:var(--muted)}
 
 /* ---------- 시간표: 4일 한 장 (시간 비례 높이) ---------- */
@@ -371,7 +371,7 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .step-badge{position:absolute;top:-14px;left:16px;font-weight:800;font-size:15px;letter-spacing:.08em;line-height:1.9;color:var(--navy);
   background:var(--pink);padding:1px 14px;transform:rotate(-2deg);box-shadow:0 2px 4px rgba(0,0,0,.08)}
 .step.two .step-badge{background:var(--sky-l)}
-.step > h3{font-size:20px;margin-bottom:14px}
+.step > h3{font-size:22px;margin-bottom:14px}
 .substeps{list-style:none;counter-reset:s;margin:0;padding:0}
 .substeps > li{counter-increment:s;position:relative;padding:0 0 22px 40px}
 .substeps > li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;
@@ -379,7 +379,7 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .substeps > li::after{content:"";position:absolute;left:13px;top:32px;bottom:6px;border-left:2px dotted rgba(44,62,102,.3)}
 .substeps > li:last-child{padding-bottom:0}
 .substeps > li:last-child::after{display:none}
-.substeps h4{margin:0 0 6px;font-size:16.5px;color:var(--ink);line-height:1.6}
+.substeps h4{margin:0 0 6px;font-size:17.5px;font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.5}
 .substeps p{margin:0 0 8px;font-size:15px}
 .rules{border:1px solid #e6e1d4;border-radius:10px;background:#fff}
 .rules summary{cursor:pointer;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 14px;font-weight:700;color:var(--navy);list-style:none}
@@ -515,6 +515,7 @@ footer p{margin:0}
 .js .rv.in{opacity:1;translate:0 0}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;translate:none;transition:none}}
 @media print{.topnav,.cta,.toast,.snow{display:none}.js .rv{opacity:1;translate:none}}
+@media (min-width:1024px){.card > h3{font-size:22px}.step > h3{font-size:24px}}
 </style>
 </head>
 <body>
