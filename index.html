@@ -249,6 +249,8 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .topics{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .topics li{padding:8px 10px;background:#fff;border-radius:8px;border:1px solid #ece8de;font-size:14px;line-height:1.45}
 .topics li b{display:block;color:var(--navy);font-size:15px}
+.topics .tp-nm{display:block;font-weight:600;color:var(--ink)}
+.topics .tp-org{display:block;font-size:13px;color:var(--muted)}
 .callout{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--pink-l);border-left:4px solid var(--pink);font-size:15px}
 .elective{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
 .elective .btn{flex:1 1 220px}
@@ -643,14 +645,14 @@ footer p{margin:0}
         <h3>선택특강</h3>
         <p class="small muted">8개 주제 중 1개를 골라요.</p>
         <ul class="topics">
-          <li><b>말씀</b>김성민 목사 (가음정교회)</li>
-          <li><b>성례</b>정규호 목사 (명곡교회)</li>
-          <li><b>기도와 찬양</b>조희래 목사 (한빛교회)</li>
-          <li><b>SFC</b>유찬양 강도사 (작은빛교회)</li>
-          <li><b>섬김</b>박호진 전도사 (진영교회)</li>
-          <li><b>결혼</b>이충만 목사 (본산교회)</li>
-          <li><b>전도</b>진형민 강도사 (반송제일교회)</li>
-          <li><b>예비대</b>김규리 간사 (경남창원지부SFC)</li>
+          <li><b>말씀</b><span class="tp-nm">김성민 목사</span><span class="tp-org">(가음정교회)</span></li>
+          <li><b>성례</b><span class="tp-nm">정규호 목사</span><span class="tp-org">(명곡교회)</span></li>
+          <li><b>기도와 찬양</b><span class="tp-nm">조희래 목사</span><span class="tp-org">(한빛교회)</span></li>
+          <li><b>SFC</b><span class="tp-nm">유찬양 강도사</span><span class="tp-org">(작은빛교회)</span></li>
+          <li><b>섬김</b><span class="tp-nm">박호진 전도사</span><span class="tp-org">(진영교회)</span></li>
+          <li><b>결혼</b><span class="tp-nm">이충만 목사</span><span class="tp-org">(본산교회)</span></li>
+          <li><b>전도</b><span class="tp-nm">진형민 강도사</span><span class="tp-org">(반송제일교회)</span></li>
+          <li><b>예비대</b><span class="tp-nm">김규리 간사</span><span class="tp-org">(경남창원지부SFC)</span></li>
         </ul>
         <p class="callout"><b>선택특강은 1월 25일(월) 오전 8시에 구글폼을 통해 선착순으로 신청받아요.</b></p>
         <!-- 구글폼 링크는 아래 <script> 맨 위 ELECTIVE_FORM_URL. 1/25 08:00(KST)에 버튼이 자동으로 열려요. -->
