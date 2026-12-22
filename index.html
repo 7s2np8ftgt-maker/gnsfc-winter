@@ -303,6 +303,9 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .el-fix em{font-style:normal;font-weight:800;color:var(--navy)}
 .el-fix strong{font-weight:800;color:var(--navy)}
 .sp .must{display:block;width:max-content;margin:0 auto 4px;font-size:11.5px;font-weight:800;color:#fff;background:var(--navy);border-radius:4px;padding:0 6px}
+.sp-div{display:flex;align-items:center;gap:10px;margin:18px 0 12px;font-size:13.5px;font-weight:800;color:var(--navy)}
+.sp-div + .sp-grid{margin-bottom:16px}
+.sp-div::before,.sp-div::after{content:"";flex:1;border-top:2px dashed rgba(44,62,102,.3)}
 .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mini .card{padding:16px 14px}
 .mini .card h3{font-size:18px}
@@ -797,10 +800,13 @@ footer p{margin:0}
       <li class="sp rv"><img src="img/sp/kim-sm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">말씀</span><span class="nm">김성민 목사</span><span class="org">가음정교회</span></li>
       <li class="sp rv"><img src="img/sp/jung-kh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">성례</span><span class="nm">정규호 목사</span><span class="org">명곡교회</span></li>
       <li class="sp rv"><img src="img/sp/cho-hr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">기도와 찬양</span><span class="nm">조희래 목사</span><span class="org">한빛교회</span></li>
-      <li class="sp rv"><img src="img/sp/yoo-cy.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">SFC</span><span class="must">중1 필수</span><span class="nm">유찬양 강도사</span><span class="org">작은빛교회</span></li>
       <li class="sp rv"><img src="img/sp/park-hj.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">섬김</span><span class="nm">박호진 전도사</span><span class="org">진영교회</span></li>
       <li class="sp rv"><img src="img/sp/lee-cm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">결혼</span><span class="nm">이충만 목사</span><span class="org">본산교회</span></li>
       <li class="sp rv"><img src="img/sp/jin-hm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">전도</span><span class="nm">진형민 강도사</span><span class="org">반송제일교회</span></li>
+    </ul>
+        <p class="sp-div"><span>중1 · 예비대 지정 강의</span></p>
+        <ul class="sp-grid">
+      <li class="sp rv"><img src="img/sp/yoo-cy.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">SFC</span><span class="must">중1 필수</span><span class="nm">유찬양 강도사</span><span class="org">작은빛교회</span></li>
       <li class="sp rv"><img src="img/sp/kim-gr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">예비대</span><span class="must">예비대 필수</span><span class="nm">김규리 간사</span><span class="org">경남창원지부SFC</span></li>
     </ul>
         <p class="callout"><b>선택특강은 1월 25일(월) 오전 8시에 구글폼을 통해 선착순으로 신청받아요.</b></p>
