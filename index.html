@@ -260,6 +260,28 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .pg{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
 .pg li{background:#fff;border-radius:8px;border:1px solid #ece8de;padding:10px 12px;font-size:15px}
 .pg li b{display:block;color:var(--navy)}
+.prog-lead{margin:-6px 0 16px;text-align:center;color:var(--muted);font-size:14.5px}
+.prog > .card,.prog .mini .card{scroll-margin-top:calc(var(--nav-h) + 16px)}
+.prog .card:target{animation:pgHi 2.4s ease-out}
+@keyframes pgHi{0%,35%{box-shadow:0 0 0 4px var(--navy),var(--shadow)}100%{box-shadow:0 0 0 4px rgba(44,62,102,0),var(--shadow)}}
+.back-tt{display:none;margin-top:12px;font-size:13.5px;font-weight:700;color:var(--navy)}
+.back-tt::before{content:"↑ "}
+.card:target .back-tt{display:inline-block}
+.spk{display:flex;align-items:center;gap:14px;margin-top:10px}
+.spk img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(44,62,102,.25)}
+.spk b{display:block;font-size:18px;font-weight:800;color:var(--ink)}
+.spk span:not(.tag){display:block;font-size:14px;color:var(--muted)}
+.spk .tag,.praise .tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--navy);background:var(--pink-l);border-radius:999px;padding:1px 10px;margin-bottom:3px}
+.prog .main-sp{margin-top:14px}
+.praise{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:14px;padding:10px 12px;background:#fff;border-radius:8px;border:1px solid #ece8de}
+.praise .tag{margin:0}
+.praise b{font-size:16px;color:var(--ink)}
+.praise span:not(.tag){font-size:13.5px;color:var(--muted)}
+.prog .sp-grid{margin-top:12px}
+.prog .sp-grid.g3{grid-template-columns:repeat(3,1fr);gap:8px}
+@media (max-width:519px){.prog .g3 .sp{padding:12px 4px 10px}.prog .g3 .sp img{width:64px;height:64px}.prog .g3 .sp .nm{font-size:15px}.prog .g3 .sp .org{font-size:12.5px}}
+.prog .sp{background:#fff;box-shadow:none;border:1px solid #ece8de}
+.prog .mini .card:last-child:nth-child(odd){grid-column:1/-1}
 .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mini .card{padding:16px 14px}
 .mini .card h3{font-size:18px}
@@ -541,9 +563,8 @@ footer p{margin:0}
   <ul class="chips" id="chips">
     <li><a href="#theme"><span>주제</span></a></li>
     <li><a href="#join" class="hl"><span>입회</span></a></li>
-    <li><a href="#program"><span>프로그램</span></a></li>
-    <li><a href="#speakers"><span>강사</span></a></li>
     <li><a href="#timetable"><span>시간표</span></a></li>
+    <li><a href="#program"><span>프로그램·강사</span></a></li>
     <li><a href="#guide"><span>생활안내</span></a></li>
     <li><a href="#map"><span>오시는 길</span></a></li>
     <li><a href="#pray"><span>기도제목</span></a></li>
@@ -591,7 +612,7 @@ footer p{margin:0}
       </div>
       <div class="btns full">
         <a class="btn" href="#join">입회 안내</a>
-        <a class="btn ghost" href="#program">프로그램 보기</a>
+        <a class="btn ghost" href="#timetable">시간표 보기</a>
       </div>
       <p class="note">입회는 교회 단위로 받아요. 학생은 우리 교회 선생님·교역자께 신청해 주세요.</p>
       <blockquote class="verse">
@@ -626,116 +647,7 @@ footer p{margin:0}
   </div>
 </section>
 
-<!-- ================= 4. 프로그램 ================= -->
-<section class="sec" id="program" aria-labelledby="program-h">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="program-h"><img class="lbl" src="img/label-program.webp" width="700" height="205" alt="프로그램 안내" loading="lazy"></h2></div>
-    <div class="prog">
-      <article class="card rv">
-        <span class="when">1일차 14:00</span>
-        <h3>개회 경건회</h3>
-        <p class="who with-av"><img class="av" src="img/sp/sung-is.webp" width="240" height="240" alt="" loading="lazy"><span>말씀: 성인수 목사 (경남지방 SFC 지도위원장)</span></p>
-      </article>
-      <article class="card tilt-r rv">
-        <span class="tape t3" aria-hidden="true"></span>
-        <span class="when">1–3일차 저녁</span>
-        <h3>저녁 경건회</h3>
-        <p>찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</p>
-      </article>
-      <article class="card rv">
-        <span class="when">2일차 오전 10:00–12:00</span>
-        <h3>전체특강 <span class="muted small">「종교개혁과 교회」</span></h3>
-        <p class="small muted">학년별로 3반으로 나눠 들어요.</p>
-        <ul class="classes">
-          <li><b>중등부 <span class="muted small">중1–중3</span></b><span>박정흠 목사 (가음정교회)</span></li>
-          <li><b>고등1부 <span class="muted small">고1·고2</span></b><span>이사현 목사 (창원세광교회)</span></li>
-          <li><b>고등2부 <span class="muted small">고3·예비대</span></b><span>안성복 목사 (창원교회)</span></li>
-        </ul>
-      </article>
-      <article class="card tilt-l rv">
-        <span class="tape" aria-hidden="true"></span>
-        <span class="when">3일차 오전 10:00–12:00</span>
-        <h3>선택특강</h3>
-        <p class="small muted">8개 주제 중 1개를 골라요.</p>
-        <ul class="topics">
-          <li><b>말씀</b><span class="tp-nm">김성민 목사</span><span class="tp-org">(가음정교회)</span></li>
-          <li><b>성례</b><span class="tp-nm">정규호 목사</span><span class="tp-org">(명곡교회)</span></li>
-          <li><b>기도와 찬양</b><span class="tp-nm">조희래 목사</span><span class="tp-org">(한빛교회)</span></li>
-          <li><b>SFC</b><span class="tp-nm">유찬양 강도사</span><span class="tp-org">(작은빛교회)</span></li>
-          <li><b>섬김</b><span class="tp-nm">박호진 전도사</span><span class="tp-org">(진영교회)</span></li>
-          <li><b>결혼</b><span class="tp-nm">이충만 목사</span><span class="tp-org">(본산교회)</span></li>
-          <li><b>전도</b><span class="tp-nm">진형민 강도사</span><span class="tp-org">(반송제일교회)</span></li>
-          <li><b>예비대</b><span class="tp-nm">김규리 간사</span><span class="tp-org">(경남창원지부SFC)</span></li>
-        </ul>
-        <p class="callout"><b>선택특강은 1월 25일(월) 오전 8시에 구글폼을 통해 선착순으로 신청받아요.</b></p>
-        <!-- 구글폼 링크는 아래 <script> 맨 위 ELECTIVE_FORM_URL. 1/25 08:00(KST)에 버튼이 자동으로 열려요. -->
-        <div class="elective">
-          <a class="btn" id="elective-btn" role="link" aria-disabled="true" aria-describedby="elective-left">1월 25일(월) 오전 8시에 열려요</a>
-          <span class="left" id="elective-left" aria-live="polite"></span>
-        </div>
-      </article>
-      <article class="card rv">
-        <span class="when">2·3일차 오후</span>
-        <h3>오후 PG</h3>
-        <ol class="pg">
-          <li><b>1) “흩어진 각 사람”</b>우리는 세상 속에서, 서로 다른 배경과 상황에 흩어져 살아가지만 하나님의 성전됨을 깨닫는 시간을 가집니다.</li>
-          <li><b>2) “하나로 지어져 가는 성전”</b>모퉁잇돌 되신 그리스도 예수 안에서 흩어졌던 우리가 서로 연결되고 연합하여 거룩한 하나님의 교회로 함께 지어져 가는 시간을 가집니다.<span class="umug"><em>우문우고</em>셋째 날 오후 PG 시간에는 ‘우리문화우리고백(우문우고)’ 시간을 가져요.</span></li>
-        </ol>
-      </article>
-      <div class="mini">
-        <article class="card tilt-r rv"><span class="when">매일</span><h3>조별 모임</h3></article>
-        <article class="card tilt-l rv"><span class="when">3일차 저녁</span><h3>교회별 모임</h3><p class="muted">저녁 경건회 이후 22:00–23:00</p></article>
-        <article class="card tilt-l rv"><span class="when">2일차 밤</span><h3>정기대회</h3><p class="muted">교회 대표 운동원</p></article>
-        <article class="card tilt-r rv"><span class="when">4일차 10:00</span><h3>폐회 경건회</h3><p class="muted with-av"><img class="av" src="img/sp/jang-ms.webp" width="240" height="240" alt="" loading="lazy"><span>말씀: 장민석 목사 (경남창원지부 SFC 책임간사)</span></p></article>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ================= 5. 강사 ================= -->
-<section class="sec" id="speakers" aria-labelledby="speakers-h">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="speakers-h"><img class="lbl" src="img/label-speaker.webp" width="700" height="184" alt="강사소개" loading="lazy"></h2></div>
-    <article class="card paper rv">
-      <span class="tape t2" aria-hidden="true"></span>
-      <div class="main-sp">
-        <img src="img/sp/woo-bh.webp" width="272" height="330" alt="우병훈 목사 사진" loading="lazy">
-        <div>
-          <span class="role">주강사 · 저녁 경건회</span>
-          <h3>우병훈 목사</h3>
-          <p class="muted">고신대학교 신학과</p>
-          <p>『교회를 아는 지식』, 『기독교 윤리학』 등 저자</p>
-        </div>
-      </div>
-    </article>
-    <div class="mini sp-mini">
-      <article class="card tilt-l rv"><img src="img/sp/sung-is.webp" width="240" height="240" alt="성인수 목사 사진" loading="lazy"><span class="when">개회 경건회</span><h3>성인수 목사</h3><p class="muted">경남지방 SFC 지도위원장</p></article>
-      <article class="card tilt-r rv"><img src="img/sp/jang-ms.webp" width="240" height="240" alt="장민석 목사 사진" loading="lazy"><span class="when">폐회 경건회</span><h3>장민석 목사</h3><p class="muted">경남창원지부 SFC 책임간사</p></article>
-    </div>
-
-    <h3 class="sp-group">전체특강 <span class="muted small">종교개혁과 교회</span></h3>
-    <ul class="sp-grid">
-      <li class="sp rv"><img src="img/sp/park-jh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">중등부</span><span class="nm">박정흠 목사</span><span class="org">가음정교회</span></li>
-      <li class="sp rv"><img src="img/sp/lee-sh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">고등1부</span><span class="nm">이사현 목사</span><span class="org">창원세광교회</span></li>
-      <li class="sp rv"><img src="img/sp/ahn-sb.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">고등2부</span><span class="nm">안성복 목사</span><span class="org">창원교회</span></li>
-    </ul>
-
-    <h3 class="sp-group">선택특강</h3>
-    <ul class="sp-grid">
-      <li class="sp rv"><img src="img/sp/kim-sm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">말씀</span><span class="nm">김성민 목사</span><span class="org">가음정교회</span></li>
-      <li class="sp rv"><img src="img/sp/jung-kh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">성례</span><span class="nm">정규호 목사</span><span class="org">명곡교회</span></li>
-      <li class="sp rv"><img src="img/sp/cho-hr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">기도와 찬양</span><span class="nm">조희래 목사</span><span class="org">한빛교회</span></li>
-      <li class="sp rv"><img src="img/sp/yoo-cy.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">SFC</span><span class="nm">유찬양 강도사</span><span class="org">작은빛교회</span></li>
-      <li class="sp rv"><img src="img/sp/park-hj.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">섬김</span><span class="nm">박호진 전도사</span><span class="org">진영교회</span></li>
-      <li class="sp rv"><img src="img/sp/lee-cm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">결혼</span><span class="nm">이충만 목사</span><span class="org">본산교회</span></li>
-      <li class="sp rv"><img src="img/sp/jin-hm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">전도</span><span class="nm">진형민 강도사</span><span class="org">반송제일교회</span></li>
-      <li class="sp rv"><img src="img/sp/kim-gr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">예비대</span><span class="nm">김규리 간사</span><span class="org">경남창원지부SFC</span></li>
-    </ul>
-
-    <h3 class="sp-group">찬양</h3>
-    <article class="card tilt-r rv"><h4>브라가 찬양팀</h4><p class="muted">경남 마창지부SFC 찬양팀</p></article>
-  </div>
-</section>
 
 <!-- ================= 6. 시간표 ================= -->
 <section class="sec" id="timetable" aria-labelledby="timetable-h">
@@ -750,11 +662,11 @@ footer p{margin:0}
           <ol>
             <li class="blank" style="--s:7;--e:12" aria-hidden="true"></li>
             <li class="deco l" style="--s:7.6;--e:11.4" aria-hidden="true"><span class="di"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-11 6.5 6.5z"/><path d="M13 4.5v2M18.5 5.5l-1.6 1.6M19.5 11h-2M9.5 3.5l.6 1.4M15.5 9.5c1-1 2.5-1 3.5 0"/></svg></span><b>환영합니다!</b><span>12시부터 로뎀관 2층에서 입회해요</span></li>
-            <li class="ev k" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">입회</span></li>
-            <li class="ev k" style="--s:14;--e:16"><span class="t">14:00–16:00</span> <span class="n">오프닝 세레머니(개회 경건회)</span> <span class="sub x" aria-hidden="true">말씀 성인수 목사</span><a class="more" href="#tn-1"><span class="sr-only">오프닝 세레머니(개회 경건회) 자세히</span></a></li>
-            <li class="ev" style="--s:16;--e:17"><span class="t">16:00–17:00</span> <span class="n">조별 모임</span></li>
+            <li class="ev k" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">입회</span><a class="more" href="#join"><span class="sr-only">입회 안내 보기</span></a></li>
+            <li class="ev k" style="--s:14;--e:16"><span class="t">14:00–16:00</span> <span class="n">오프닝 세레머니(개회 경건회)</span> <span class="sub x" aria-hidden="true">말씀 성인수 목사</span><a class="more" href="#p-open"><span class="sr-only">오프닝 세레머니(개회 경건회) 설명 보기</span></a></li>
+            <li class="ev" style="--s:16;--e:17"><span class="t">16:00–17:00</span> <span class="n">조별 모임</span><a class="more" href="#p-group"><span class="sr-only">조별 모임 설명 보기</span></a></li>
             <li class="ev meal" style="--s:17;--e:19"><span class="t">17:00–19:00</span> <span class="n">저녁 식사</span></li>
-            <li class="ev k" style="--s:19;--e:23"><span class="t">19:00–23:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</span><a class="more" href="#tn-2"><span class="sr-only">저녁 경건회 자세히</span></a></li>
+            <li class="ev k" style="--s:19;--e:23"><span class="t">19:00–23:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</span><a class="more" href="#p-evening"><span class="sr-only">저녁 경건회 설명 보기</span></a></li>
             <li class="ev rest" style="--s:23;--e:24"><span class="t">23:00</span> <span class="n">세면 및 취침</span></li>
           </ol>
         </div>
@@ -762,13 +674,13 @@ footer p{margin:0}
           <h3><span class="dn">2일차</span> <span class="dd">1.28 목</span></h3>
           <ol>
             <li class="ev rest" style="--s:7;--e:8"><span class="t">07:00–08:00</span> <span class="n">기상 및 세면</span></li>
-            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span></li>
-            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">전체특강</span> <span class="sub x" aria-hidden="true">종교개혁과 교회 · 학년별 3반</span><a class="more" href="#tn-3"><span class="sr-only">전체특강 자세히</span></a></li>
+            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span><a class="more" href="#p-group"><span class="sr-only">조별 모임 설명 보기</span></a></li>
+            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">전체특강</span> <span class="sub x" aria-hidden="true">종교개혁과 교회 · 학년별 3반</span><a class="more" href="#p-lecture"><span class="sr-only">전체특강 설명 보기</span></a></li>
             <li class="ev meal" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">점심 식사</span></li>
-            <li class="ev k" style="--s:14;--e:17"><span class="t">14:00–17:00</span> <span class="n">오후 PG</span> <span class="sub x" aria-hidden="true">“흩어진 각 사람”</span><a class="more" href="#tn-3"><span class="sr-only">오후 PG 자세히</span></a></li>
+            <li class="ev k" style="--s:14;--e:17"><span class="t">14:00–17:00</span> <span class="n">오후 PG</span> <span class="sub x" aria-hidden="true">“흩어진 각 사람”</span><a class="more" href="#p-pg"><span class="sr-only">오후 PG 설명 보기</span></a></li>
             <li class="ev meal" style="--s:17;--e:19"><span class="t">17:00–19:00</span> <span class="n">저녁 식사</span></li>
-            <li class="ev k" style="--s:19;--e:23"><span class="t">19:00–23:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</span><a class="more" href="#tn-2"><span class="sr-only">저녁 경건회 자세히</span></a></li>
-            <li class="ev" style="--s:23;--e:24"><span class="t">23:00</span> <span class="n">정기대회</span> <span class="sub x" aria-hidden="true">교회 대표 운동원</span><a class="more" href="#tn-4"><span class="sr-only">정기대회 자세히</span></a></li>
+            <li class="ev k" style="--s:19;--e:23"><span class="t">19:00–23:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</span><a class="more" href="#p-evening"><span class="sr-only">저녁 경건회 설명 보기</span></a></li>
+            <li class="ev" style="--s:23;--e:24"><span class="t">23:00</span> <span class="n">정기대회</span> <span class="sub x" aria-hidden="true">교회 대표 운동원</span><a class="more" href="#p-assembly"><span class="sr-only">정기대회 설명 보기</span></a></li>
             <li class="ev rest" style="--s:24;--e:25"><span class="t">00:00</span> <span class="n">세면 및 취침</span></li>
           </ol>
         </div>
@@ -776,13 +688,13 @@ footer p{margin:0}
           <h3><span class="dn">3일차</span> <span class="dd">1.29 금</span></h3>
           <ol>
             <li class="ev rest" style="--s:7;--e:8"><span class="t">07:00–08:00</span> <span class="n">기상 및 세면</span></li>
-            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span></li>
-            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">선택특강</span> <span class="sub x" aria-hidden="true">8개 주제 중 1개</span><a class="more" href="#tn-3"><span class="sr-only">선택특강 자세히</span></a></li>
+            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span><a class="more" href="#p-group"><span class="sr-only">조별 모임 설명 보기</span></a></li>
+            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">선택특강</span> <span class="sub x" aria-hidden="true">8개 주제 중 1개</span><a class="more" href="#p-elective"><span class="sr-only">선택특강 설명 보기</span></a></li>
             <li class="ev meal" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">점심 식사</span></li>
-            <li class="ev k" style="--s:14;--e:16"><span class="t">14:00–16:00</span> <span class="n">오후 PG · 우문우고</span> <span class="sub x" aria-hidden="true">“하나로 지어져 가는 성전” · 우리문화우리고백</span><a class="more" href="#tn-3"><span class="sr-only">오후 PG · 우문우고 자세히</span></a></li>
+            <li class="ev k" style="--s:14;--e:16"><span class="t">14:00–16:00</span> <span class="n">오후 PG · 우문우고</span> <span class="sub x" aria-hidden="true">“하나로 지어져 가는 성전” · 우리문화우리고백</span><a class="more" href="#p-pg"><span class="sr-only">오후 PG · 우문우고 설명 보기</span></a></li>
             <li class="ev meal" style="--s:16;--e:18"><span class="t">16:00–18:00</span> <span class="n">저녁 식사</span></li>
-            <li class="ev k" style="--s:18;--e:22"><span class="t">18:00–22:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</span><a class="more" href="#tn-2"><span class="sr-only">저녁 경건회 자세히</span></a></li>
-            <li class="ev" style="--s:22;--e:23"><span class="t">22:00–23:00</span> <span class="n">교회별 모임</span><a class="more" href="#tn-5"><span class="sr-only">교회별 모임 자세히</span></a></li>
+            <li class="ev k" style="--s:18;--e:22"><span class="t">18:00–22:00</span> <span class="n">저녁 경건회</span> <span class="sub x" aria-hidden="true">찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</span><a class="more" href="#p-evening"><span class="sr-only">저녁 경건회 설명 보기</span></a></li>
+            <li class="ev" style="--s:22;--e:23"><span class="t">22:00–23:00</span> <span class="n">교회별 모임</span><a class="more" href="#p-church"><span class="sr-only">교회별 모임 설명 보기</span></a></li>
             <li class="ev rest" style="--s:23;--e:24"><span class="t">23:00</span> <span class="n">세면 및 취침</span></li>
           </ol>
         </div>
@@ -790,28 +702,108 @@ footer p{margin:0}
           <h3><span class="dn">4일차</span> <span class="dd">1.30 토</span></h3>
           <ol>
             <li class="ev rest" style="--s:7;--e:8"><span class="t">07:00–08:00</span> <span class="n">기상 및 세면</span></li>
-            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span></li>
-            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">클로징 세리머니(폐회 경건회)</span> <span class="sub" style="-webkit-line-clamp:2">찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</span><a class="more" href="#tn-6"><span class="sr-only">클로징 세리머니(폐회 경건회) 자세히</span></a></li>
+            <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span><a class="more" href="#p-group"><span class="sr-only">조별 모임 설명 보기</span></a></li>
+            <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">클로징 세리머니(폐회 경건회)</span> <span class="sub" style="-webkit-line-clamp:2">찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</span><a class="more" href="#p-close"><span class="sr-only">클로징 세리머니(폐회 경건회) 설명 보기</span></a></li>
             <li class="ev" style="--s:12;--e:13"><span class="t">12:00 이후</span> <span class="n">귀가 <small>(폐회 후 집으로)</small></span></li>
             <li class="blank" style="--s:13;--e:25" aria-hidden="true"></li>
             <li class="deco r" style="--s:13.6;--e:17.4" aria-hidden="true"><span class="di"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></span><b>조심히 집으로!</b><span>다음 대회에서 또 만나요</span></li>
           </ol>
         </div>
       </div>
-      <p class="tt-legend" aria-hidden="true"><span class="lg k">주요 순서</span><span class="lg meal">식사</span><span class="lg rest">세면·취침</span><span class="lg more-i">눌러서 자세히</span></p>
-      <h3 class="tn-h">자세히</h3>
-      <ul class="tn">
-        <li id="tn-1"><b>1일차 14:00–16:00 · 오프닝 세레머니(개회 경건회)</b>말씀: 성인수 목사 (경남지방 SFC 지도위원장)</li>
-        <li id="tn-2"><b>1–3일차 저녁 경건회</b>찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</li>
-        <li id="tn-3"><b>2일차 전체특강 · 3일차 선택특강 · 2·3일차 오후 PG</b>3일차 오후 PG 시간에는 우리문화우리고백(우문우고)도 함께해요. 반·주제·강사와 PG 내용은 <a href="#program">프로그램 안내</a>에 있어요.</li>
-        <li id="tn-4"><b>2일차 23:00 · 정기대회</b>교회 대표 운동원</li>
-        <li id="tn-5"><b>3일차 22:00–23:00 · 교회별 모임</b>저녁 경건회 이후 교회별로 모여요.</li>
-        <li id="tn-6"><b>4일차 10:00–12:00 · 클로징 세리머니(폐회 경건회)</b>찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</li>
-      </ul>
+      <p class="tt-legend" aria-hidden="true"><span class="lg k">주요 순서</span><span class="lg meal">식사</span><span class="lg rest">세면·취침</span><span class="lg more-i">누르면 설명으로 이동</span></p>
     </div>
     <p class="foot">현장 사정에 따라 시간이 조금 바뀔 수 있어요.</p>
   </div>
 </section>
+
+<!-- ================= 4. 프로그램 · 강사 ================= -->
+<section class="sec" id="program" aria-labelledby="program-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="program-h"><img class="lbl" src="img/label-program.webp" width="700" height="205" alt="프로그램 안내 · 강사 소개" loading="lazy"></h2></div>
+    <p class="prog-lead">프로그램 설명과 강사를 함께 소개해요. 시간표에서 프로그램을 누르면 여기로 와요.</p>
+    <div class="prog">
+      <article class="card rv" id="p-open">
+        <span class="when">1일차 14:00–16:00</span>
+        <h3>오프닝 세레머니 <span class="muted small">개회 경건회</span></h3>
+        <div class="spk"><img src="img/sp/sung-is.webp" width="240" height="240" alt="성인수 목사 사진" loading="lazy"><div><span class="tag">말씀</span><b>성인수 목사</b><span>경남지방 SFC 지도위원장</span></div></div>
+        <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
+      </article>
+      <article class="card paper tilt-r rv" id="p-evening">
+        <span class="tape t3" aria-hidden="true"></span>
+        <span class="when">1–3일차 저녁</span>
+        <h3>저녁 경건회</h3>
+        <p>찬양과 말씀, 기도회로 하루를 마무리하는 시간이에요. 주강사 우병훈 목사님이 저녁경건회 말씀을 전해요.</p>
+        <div class="main-sp">
+        <img src="img/sp/woo-bh.webp" width="272" height="330" alt="우병훈 목사 사진" loading="lazy">
+        <div>
+          <span class="role">주강사 · 저녁 경건회</span>
+          <h3>우병훈 목사</h3>
+          <p class="muted">고신대학교 신학과</p>
+          <p>『교회를 아는 지식』, 『기독교 윤리학』 등 저자</p>
+        </div>
+      </div>
+        <div class="praise"><span class="tag">찬양</span><b>브라가 찬양팀</b><span>경남 마창지부SFC 찬양팀</span></div>
+        <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
+      </article>
+      <article class="card rv" id="p-lecture">
+        <span class="when">2일차 오전 10:00–12:00</span>
+        <h3>전체특강 <span class="muted small">「종교개혁과 교회」</span></h3>
+        <p class="small muted">학년별로 3반으로 나눠 들어요.</p>
+        <ul class="sp-grid g3">
+      <li class="sp rv"><img src="img/sp/park-jh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">중등부</span><span class="nm">박정흠 목사</span><span class="org">가음정교회</span></li>
+      <li class="sp rv"><img src="img/sp/lee-sh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">고등1부</span><span class="nm">이사현 목사</span><span class="org">창원세광교회</span></li>
+      <li class="sp rv"><img src="img/sp/ahn-sb.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">고등2부</span><span class="nm">안성복 목사</span><span class="org">창원교회</span></li>
+    </ul>
+        <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
+      </article>
+      <article class="card tilt-l rv" id="p-pg">
+        <span class="tape" aria-hidden="true"></span>
+        <span class="when">2·3일차 오후</span>
+        <h3>오후 PG</h3>
+        <ol class="pg">
+          <li><b>1) “흩어진 각 사람” <span class="muted small">2일차</span></b>우리는 세상 속에서, 서로 다른 배경과 상황에 흩어져 살아가지만 하나님의 성전됨을 깨닫는 시간을 가집니다.</li>
+          <li><b>2) “하나로 지어져 가는 성전” <span class="muted small">3일차</span></b>모퉁잇돌 되신 그리스도 예수 안에서 흩어졌던 우리가 서로 연결되고 연합하여 거룩한 하나님의 교회로 함께 지어져 가는 시간을 가집니다.<span class="umug"><em>우문우고</em>셋째 날 오후 PG 시간에는 ‘우리문화우리고백(우문우고)’ 시간을 가져요.</span></li>
+        </ol>
+        <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
+      </article>
+      <article class="card rv" id="p-elective">
+        <span class="when">3일차 오전 10:00–12:00</span>
+        <h3>선택특강</h3>
+        <p class="small muted">8개 주제 중 1개를 골라요.</p>
+        <ul class="sp-grid">
+      <li class="sp rv"><img src="img/sp/kim-sm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">말씀</span><span class="nm">김성민 목사</span><span class="org">가음정교회</span></li>
+      <li class="sp rv"><img src="img/sp/jung-kh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">성례</span><span class="nm">정규호 목사</span><span class="org">명곡교회</span></li>
+      <li class="sp rv"><img src="img/sp/cho-hr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">기도와 찬양</span><span class="nm">조희래 목사</span><span class="org">한빛교회</span></li>
+      <li class="sp rv"><img src="img/sp/yoo-cy.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">SFC</span><span class="nm">유찬양 강도사</span><span class="org">작은빛교회</span></li>
+      <li class="sp rv"><img src="img/sp/park-hj.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">섬김</span><span class="nm">박호진 전도사</span><span class="org">진영교회</span></li>
+      <li class="sp rv"><img src="img/sp/lee-cm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">결혼</span><span class="nm">이충만 목사</span><span class="org">본산교회</span></li>
+      <li class="sp rv"><img src="img/sp/jin-hm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">전도</span><span class="nm">진형민 강도사</span><span class="org">반송제일교회</span></li>
+      <li class="sp rv"><img src="img/sp/kim-gr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">예비대</span><span class="nm">김규리 간사</span><span class="org">경남창원지부SFC</span></li>
+    </ul>
+        <p class="callout"><b>선택특강은 1월 25일(월) 오전 8시에 구글폼을 통해 선착순으로 신청받아요.</b></p>
+        <!-- 구글폼 링크는 아래 <script> 맨 위 ELECTIVE_FORM_URL. 1/25 08:00(KST)에 버튼이 자동으로 열려요. -->
+        <div class="elective">
+          <a class="btn" id="elective-btn" role="link" aria-disabled="true" aria-describedby="elective-left">1월 25일(월) 오전 8시에 열려요</a>
+          <span class="left" id="elective-left" aria-live="polite"></span>
+        </div>
+        <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
+      </article>
+      <div class="mini">
+        <article class="card tilt-r rv" id="p-group"><span class="when">매일</span><h3>조별 모임</h3><p class="muted">조원들과 함께 나누는 시간</p><a class="back-tt" href="#timetable">시간표로 돌아가기</a></article>
+        <article class="card tilt-l rv" id="p-assembly"><span class="when">2일차 23:00</span><h3>정기대회</h3><p class="muted">교회 대표 운동원</p><a class="back-tt" href="#timetable">시간표로 돌아가기</a></article>
+        <article class="card tilt-l rv" id="p-church"><span class="when">3일차 22:00–23:00</span><h3>교회별 모임</h3><p class="muted">저녁 경건회 이후 교회별로 모여요.</p><a class="back-tt" href="#timetable">시간표로 돌아가기</a></article>
+      </div>
+      <article class="card tilt-r rv" id="p-close">
+        <span class="when">4일차 10:00–12:00</span>
+        <h3>클로징 세리머니 <span class="muted small">폐회 경건회</span></h3>
+        <p>찬양(브라가 찬양팀), 기수단 입장 · 폐회 선언, 운동원 파송</p>
+        <div class="spk"><img src="img/sp/jang-ms.webp" width="240" height="240" alt="장민석 목사 사진" loading="lazy"><div><span class="tag">말씀</span><b>장민석 목사</b><span>경남창원지부 SFC 책임간사</span></div></div>
+        <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 
 <!-- ================= 7. 입회 안내 ================= -->
 <section class="sec" id="join" aria-labelledby="join-h">
