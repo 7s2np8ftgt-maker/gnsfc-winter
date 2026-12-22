@@ -172,7 +172,6 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .hero .church{max-width:440px;margin:-6px auto 0;width:92%}
 .verse{margin:4px auto 0;max-width:540px;text-align:center;color:var(--navy);font-size:15.5px;line-height:1.8}
 .verse p{margin:0}
-@media (max-width:719px){.hero-text .verse .vl{display:block}}
 .verse cite{display:block;margin-top:4px;font-style:normal;font-size:14px;color:var(--muted);font-weight:600}
 .dday{display:flex;justify-content:center;margin:14px 0 2px}
 .dday b{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:999px;padding:9px 18px;
@@ -307,11 +306,14 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .sp-div{display:flex;align-items:center;gap:10px;margin:18px 0 12px;font-size:13.5px;font-weight:800;color:var(--navy)}
 .sp-div + .sp-grid{margin-bottom:16px}
 .sp-div::before,.sp-div::after{content:"";flex:1;border-top:2px dashed rgba(44,62,102,.3)}
-.vq{position:relative;margin:22px 0 0;padding:52px 22px 40px;border-radius:6px;overflow:hidden;text-align:center;color:#fff;box-shadow:var(--shadow);
+.vq{position:relative;margin:0 0 40px;padding:52px 22px 40px;border-radius:6px;overflow:hidden;text-align:center;color:#fff;box-shadow:var(--shadow);
   background:linear-gradient(rgba(28,40,70,.6),rgba(28,40,70,.74)),url(img/p-hall.webp) center 62%/cover #2c3e66}
 .vq p{margin:0;font-size:clamp(17px,4.6vw,22px);font-weight:800;line-height:1.6;letter-spacing:-.02em;word-break:keep-all}
-@media (max-width:519px){.vq .vl{display:block}.vq{padding:44px 18px 38px}}
 .vq cite{display:block;margin-top:10px;font-style:normal;font-size:14px;font-weight:700;color:var(--pink)}
+.vq .vl{display:block}
+@media (max-width:519px){.vq{padding:44px 16px 38px}}
+@media (min-width:720px){.vq{width:min(1000px,calc(100vw - 64px));margin-left:50%;translate:-50% 0;padding:96px 40px 84px;border-radius:8px;background-position:center 58%}.js .vq.rv{translate:-50% 18px}.js .vq.rv.in{translate:-50% 0}.vq p{font-size:27px;line-height:1.65}.vq cite{font-size:16px;margin-top:16px}}
+@media (min-width:720px) and (prefers-reduced-motion:reduce){.js .vq.rv{translate:-50% 0}}
 .pg-ph{margin:12px 0 4px;position:relative}
 .pg-ph img{display:block;width:100%;height:auto;aspect-ratio:1200/380;object-fit:cover;border-radius:6px;border:4px solid #fff;box-shadow:0 4px 12px -4px rgba(0,0,0,.3)}
 .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -648,10 +650,6 @@ footer p{margin:0}
         <a class="btn ghost" href="#timetable">시간표 보기</a>
       </div>
       <p class="note">입회는 교회 단위로 받아요. 학생은 우리 교회 선생님·교역자께 신청해 주세요.</p>
-      <blockquote class="verse">
-        <p><span class="vl">“그의 안에서 건물마다 서로 연결하여</span> <span class="vl">주 안에서 성전이 되어 가고</span> <span class="vl">너희도 성령 안에서</span> <span class="vl">하나님이 거하실 처소가 되기 위하여</span> <span class="vl">그리스도 예수 안에서 함께 지어져 가느니라”</span></p>
-        <cite>에베소서 2:21–22</cite>
-      </blockquote>
     </div>
   </div>
 </header>
@@ -659,6 +657,10 @@ footer p{margin:0}
 <!-- ================= 3. 주제 해설 ================= -->
 <section class="sec" id="theme" aria-labelledby="theme-h">
   <div class="wrap">
+    <blockquote class="vq rv">
+      <p><span class="vl">“그의 안에서 건물마다 서로 연결하여</span> <span class="vl">주 안에서 성전이 되어 가고</span> <span class="vl">너희도 성령 안에서</span> <span class="vl">하나님이 거하실 처소가 되기 위하여</span> <span class="vl">그리스도 예수 안에서 함께 지어져 가느니라”</span></p>
+      <cite>에베소서 2:21–22</cite>
+    </blockquote>
     <div class="sec-head"><h2 class="strip" id="theme-h">주제 해설</h2></div>
     <article class="card paper essay rv">
       <span class="tape t0" aria-hidden="true"></span>
@@ -677,10 +679,6 @@ footer p{margin:0}
         </div>
       </details>
     </article>
-    <blockquote class="vq rv">
-      <p><span class="vl">“그의 안에서 건물마다 서로 연결하여</span> <span class="vl">주 안에서 성전이 되어 가고</span> <span class="vl">너희도 성령 안에서</span> <span class="vl">하나님이 거하실 처소가 되기 위하여</span> <span class="vl">그리스도 예수 안에서 함께 지어져 가느니라”</span></p>
-      <cite>에베소서 2:21–22</cite>
-    </blockquote>
   </div>
 </section>
 
