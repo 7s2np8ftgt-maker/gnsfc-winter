@@ -298,6 +298,11 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 .sl-g li b i{font-style:normal;color:var(--muted);font-weight:500;margin:0 2px}
 .sl-g li span{display:block;font-size:13px;color:var(--muted)}
 .sl-link{margin-left:auto;font-size:13.5px;font-weight:700;color:var(--navy)}
+.el-fix{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:10px 0 4px;padding:10px 12px;border-radius:8px;background:var(--pink-l);border:1px solid var(--pink);font-size:15px;color:var(--ink)}
+.el-fix b{font-size:13px;font-weight:800;color:#fff;background:var(--navy);border-radius:5px;padding:1px 8px}
+.el-fix em{font-style:normal;font-weight:800;color:var(--navy)}
+.el-fix strong{font-weight:800;color:var(--navy)}
+.sp .must{display:block;width:max-content;margin:0 auto 4px;font-size:11.5px;font-weight:800;color:#fff;background:var(--navy);border-radius:4px;padding:0 6px}
 .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mini .card{padding:16px 14px}
 .mini .card h3{font-size:18px}
@@ -787,15 +792,16 @@ footer p{margin:0}
         <span class="when">3일차 오전 10:00–12:00</span>
         <h3>선택특강</h3>
         <p class="small muted">8개 주제 중 1개를 골라요.</p>
+        <p class="el-fix"><b>꼭 확인해 주세요</b><span><em>중1</em>은 <strong>SFC</strong> 강의를, <em>예비대</em>는 <strong>예비대</strong> 강의를 들어요.</span></p>
         <ul class="sp-grid">
       <li class="sp rv"><img src="img/sp/kim-sm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">말씀</span><span class="nm">김성민 목사</span><span class="org">가음정교회</span></li>
       <li class="sp rv"><img src="img/sp/jung-kh.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">성례</span><span class="nm">정규호 목사</span><span class="org">명곡교회</span></li>
       <li class="sp rv"><img src="img/sp/cho-hr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">기도와 찬양</span><span class="nm">조희래 목사</span><span class="org">한빛교회</span></li>
-      <li class="sp rv"><img src="img/sp/yoo-cy.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">SFC</span><span class="nm">유찬양 강도사</span><span class="org">작은빛교회</span></li>
+      <li class="sp rv"><img src="img/sp/yoo-cy.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">SFC</span><span class="must">중1 필수</span><span class="nm">유찬양 강도사</span><span class="org">작은빛교회</span></li>
       <li class="sp rv"><img src="img/sp/park-hj.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">섬김</span><span class="nm">박호진 전도사</span><span class="org">진영교회</span></li>
       <li class="sp rv"><img src="img/sp/lee-cm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">결혼</span><span class="nm">이충만 목사</span><span class="org">본산교회</span></li>
       <li class="sp rv"><img src="img/sp/jin-hm.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">전도</span><span class="nm">진형민 강도사</span><span class="org">반송제일교회</span></li>
-      <li class="sp rv"><img src="img/sp/kim-gr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">예비대</span><span class="nm">김규리 간사</span><span class="org">경남창원지부SFC</span></li>
+      <li class="sp rv"><img src="img/sp/kim-gr.webp" width="240" height="240" alt="" loading="lazy"><span class="tag">예비대</span><span class="must">예비대 필수</span><span class="nm">김규리 간사</span><span class="org">경남창원지부SFC</span></li>
     </ul>
         <p class="callout"><b>선택특강은 1월 25일(월) 오전 8시에 구글폼을 통해 선착순으로 신청받아요.</b></p>
         <!-- 구글폼 링크는 아래 <script> 맨 위 ELECTIVE_FORM_URL. 1/25 08:00(KST)에 버튼이 자동으로 열려요. -->
