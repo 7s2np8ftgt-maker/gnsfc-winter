@@ -375,6 +375,14 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px 4px;text-align:center;
   background:rgba(255,253,248,.92);border:1.5px dashed var(--pink);border-radius:10px;color:var(--navy);word-break:keep-all;line-height:1.3}
 .pg .umug{display:block;margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--sky-ll);color:var(--navy);font-size:14.5px}
+.pg .umug .um-d{margin:8px 0 0}
+.pg .umug .um-i{margin:8px 0 0;display:grid;gap:3px}
+.pg .umug .um-i div{display:flex;gap:8px}
+.pg .umug .um-i dt{flex:none;display:inline;font-weight:800}
+.pg .umug .um-i dd{margin:0}
+.pg .umug .um-w{margin:6px 0 0;font-size:14px}
+.pg li .umug .um-w b{display:inline;color:var(--red)}
+.pg .umug .um-b{margin-top:10px}
 .pg .umug em{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:4px;background:var(--navy);color:#fff;font-style:normal;font-size:12.5px;font-weight:800}
 .blank{position:absolute;left:0;right:0;top:calc((var(--s) - 7) * var(--hr) + 1px);height:calc((var(--e) - var(--s)) * var(--hr) - 1px);background:var(--paper-2)}
 .day.today .blank{background:linear-gradient(rgba(233,201,204,.28),rgba(233,201,204,.28)),var(--paper-2);left:2px;right:2px}
@@ -799,7 +807,18 @@ footer p{margin:0}
         <h3>오후 PG</h3>
         <ol class="pg">
           <li><b>1) “흩어진 각 사람” <span class="muted small">2일차</span></b>우리는 세상 속에서, 서로 다른 배경과 상황에 흩어져 살아가지만 하나님의 성전됨을 깨닫는 시간을 가집니다.</li>
-          <li><b>2) “하나로 지어져 가는 성전” <span class="muted small">3일차</span></b>모퉁잇돌 되신 그리스도 예수 안에서 흩어졌던 우리가 서로 연결되고 연합하여 거룩한 하나님의 교회로 함께 지어져 가는 시간을 가집니다.<span class="umug"><em>우문우고</em>셋째 날 오후 PG 시간에는 ‘우리문화우리고백(우문우고)’ 시간을 가져요.</span></li>
+          <li><b>2) “하나로 지어져 가는 성전” <span class="muted small">3일차</span></b>모퉁잇돌 되신 그리스도 예수 안에서 흩어졌던 우리가 서로 연결되고 연합하여 거룩한 하나님의 교회로 함께 지어져 가는 시간을 가집니다.<div class="umug"><em>우문우고</em>셋째 날 오후 PG 시간에는 ‘우리문화우리고백(우문우고)’ 시간을 가져요.
+            <p class="um-d">우문우고는 개교회의 운동원들이 나와 합창, 독창, CCD 등 다양한 방법으로 하나님께 사랑을 표현하는 시간이에요. 운동원분들의 많은 참여 바라요 :)</p>
+            <dl class="um-i">
+              <div><dt>신청 기간</dt><dd>2026년 12월 27일(일) ~ 2027년 1월 15일(금)</dd></div>
+              <div><dt>신청 방법</dt><dd>아래 버튼(네이버 폼)으로 신청해요</dd></div>
+            </dl>
+            <p class="um-w"><b>선착순 15팀</b>만 신청받아서 일찍 마감될 수 있어요!</p>
+            <div class="elective um-b">
+              <a class="btn" id="umug-btn" role="link" aria-disabled="true" aria-describedby="umug-left">12월 27일(일)부터 신청할 수 있어요</a>
+              <span class="left" id="umug-left" aria-live="polite"></span>
+            </div>
+          </div></li>
         </ol>
         <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
       </article>
@@ -1194,6 +1213,9 @@ footer p{margin:0}
 <script>
 /* ===== 설정 (여기만 고치면 돼요) ===== */
 var ELECTIVE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScCqyJ-DnGZQSVS5ANYURTpcGeBTmNeoNY_mghT1sYJ_nms5g/viewform"; // 선택특강 구글폼(응답을 닫아 두면 구글이 마감 화면을 보여줘요)
+var UMUG_FORM_URL = "https://m.site.naver.com/2nymC"; // 우문우고 신청 네이버 폼(포스터 QR 링크)
+var UMUG_OPEN_AT = Date.parse("2026-12-27T00:00:00+09:00"); // 우문우고 신청 시작(KST)
+var UMUG_CLOSE_AT = Date.parse("2027-01-16T00:00:00+09:00"); // 1/15(금)까지 받고 닫힘
 var ELECTIVE_OPEN_AT = Date.parse("2027-01-25T08:00:00+09:00"); // 선택특강 신청 시작 시각(KST)
 
 (function(){
@@ -1279,6 +1301,38 @@ var ELECTIVE_OPEN_AT = Date.parse("2027-01-25T08:00:00+09:00"); // 선택특강 
     });
     updateElective();
     eTimer = setInterval(updateElective, 30000); // 열어 둔 채 8시가 지나도 새로고침 없이 열리도록
+  }
+
+  /* ---------- 우문우고 신청 버튼 (기간 잠금) ---------- */
+  var uBtn = $('#umug-btn'), uLeft = $('#umug-left');
+  function updateUmug(){
+    if (!uBtn) return;
+    var t = now();
+    if (t >= UMUG_OPEN_AT && t < UMUG_CLOSE_AT){
+      uBtn.textContent = '우문우고 신청하기 (선착순 15팀)';
+      uBtn.href = UMUG_FORM_URL; uBtn.target = '_blank'; uBtn.rel = 'noopener';
+      uBtn.removeAttribute('aria-disabled'); uBtn.removeAttribute('role'); uBtn.removeAttribute('tabindex');
+      uBtn.setAttribute('aria-label', '우문우고 신청하기 (선착순 15팀, 새 창)');
+      var left = kstDay(UMUG_CLOSE_AT) - 1 - kstDay(t);
+      uLeft.textContent = left > 0 ? '신청 마감까지 D-' + left : '오늘 신청 마감';
+      return;
+    }
+    uBtn.removeAttribute('href'); uBtn.removeAttribute('target'); uBtn.removeAttribute('aria-label');
+    uBtn.setAttribute('role', 'link'); uBtn.setAttribute('aria-disabled', 'true'); uBtn.tabIndex = 0;
+    if (t < UMUG_OPEN_AT){
+      uBtn.textContent = '12월 27일(일)부터 신청할 수 있어요';
+      uLeft.textContent = '신청 시작까지 D-' + (kstDay(UMUG_OPEN_AT) - kstDay(t));
+    } else {
+      uBtn.textContent = '우문우고 신청이 마감됐어요';
+      uLeft.textContent = '';
+    }
+  }
+  if (uBtn){
+    uBtn.addEventListener('click', function(e){
+      if (uBtn.getAttribute('aria-disabled') === 'true'){ e.preventDefault(); toast(uBtn.textContent); }
+    });
+    updateUmug();
+    setInterval(updateUmug, 60000);
   }
 
   /* ---------- 토스트 & 복사 ---------- */
