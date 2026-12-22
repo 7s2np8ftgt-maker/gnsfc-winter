@@ -320,6 +320,8 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
   background:rgba(255,253,248,.92);border:1.5px dashed var(--pink);border-radius:10px;color:var(--navy);word-break:keep-all;line-height:1.3}
 .pg .umug{display:block;margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--sky-ll);color:var(--navy);font-size:14.5px}
 .pg .umug em{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:4px;background:var(--navy);color:#fff;font-style:normal;font-size:12.5px;font-weight:800}
+.blank{position:absolute;left:0;right:0;top:calc((var(--s) - 7) * var(--hr) + 1px);height:calc((var(--e) - var(--s)) * var(--hr) - 1px);background:var(--paper-2)}
+.day.today .blank{background:linear-gradient(rgba(233,201,204,.28),rgba(233,201,204,.28)),var(--paper-2);left:2px;right:2px}
 .deco .di{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pink-l);flex:none}
 .deco .di svg{width:20px;height:20px}
 .deco b{font-size:13px;font-weight:800;letter-spacing:-.03em}
@@ -746,6 +748,7 @@ footer p{margin:0}
         <div class="day" data-date="2027-01-27">
           <h3><span class="dn">1일차</span> <span class="dd">1.27 수</span></h3>
           <ol>
+            <li class="blank" style="--s:7;--e:12" aria-hidden="true"></li>
             <li class="deco l" style="--s:7.6;--e:11.4" aria-hidden="true"><span class="di"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-11 6.5 6.5z"/><path d="M13 4.5v2M18.5 5.5l-1.6 1.6M19.5 11h-2M9.5 3.5l.6 1.4M15.5 9.5c1-1 2.5-1 3.5 0"/></svg></span><b>환영합니다!</b><span>12시부터 로뎀관 2층에서 입회해요</span></li>
             <li class="ev k" style="--s:12;--e:14"><span class="t">12:00–14:00</span> <span class="n">입회</span></li>
             <li class="ev k" style="--s:14;--e:16"><span class="t">14:00–16:00</span> <span class="n">오프닝 세레머니(개회 경건회)</span> <span class="sub x" aria-hidden="true">말씀 성인수 목사</span><a class="more" href="#tn-1"><span class="sr-only">오프닝 세레머니(개회 경건회) 자세히</span></a></li>
@@ -790,6 +793,7 @@ footer p{margin:0}
             <li class="ev" style="--s:8;--e:10"><span class="t">08:00–10:00</span> <span class="n">조별 모임 · 아침 식사</span></li>
             <li class="ev k" style="--s:10;--e:12"><span class="t">10:00–12:00</span> <span class="n">클로징 세리머니(폐회 경건회)</span> <span class="sub" style="-webkit-line-clamp:2">찬양(브라가 찬양팀), 말씀 장민석 목사(경남창원지부 SFC 책임간사), 기수단 입장 · 폐회 선언, 운동원 파송</span><a class="more" href="#tn-6"><span class="sr-only">클로징 세리머니(폐회 경건회) 자세히</span></a></li>
             <li class="ev" style="--s:12;--e:13"><span class="t">12:00 이후</span> <span class="n">귀가 <small>(폐회 후 집으로)</small></span></li>
+            <li class="blank" style="--s:13;--e:25" aria-hidden="true"></li>
             <li class="deco r" style="--s:13.6;--e:17.4" aria-hidden="true"><span class="di"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></span><b>조심히 집으로!</b><span>다음 대회에서 또 만나요</span></li>
           </ol>
         </div>
