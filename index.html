@@ -34,6 +34,10 @@ if(!location.hash&&!q&&!/[?&]nointro\b/.test(location.search))document.documentE
 <!-- 웹폰트는 렌더링을 막지 않도록 비동기로 불러와요 -->
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap"></noscript>
 <link rel="preload" as="image" href="img/church.webp" imagesrcset="img/church-660.webp 660w, img/church.webp 1100w" imagesizes="(max-width: 599px) 220px, (max-width: 959px) 440px, 480px" fetchpriority="high">
 
 <style>
@@ -41,6 +45,7 @@ if(!location.hash&&!q&&!/[?&]nointro\b/.test(location.search))document.documentE
   --navy:#2c3e66; --navy-2:#3e5487; --sky:#8fb0d8; --sky-l:#dce8f5; --sky-ll:#eef4fa;
   --pink:#e9c9cc; --pink-l:#f6e6e7; --ivory:#f8f6f1; --paper-2:#fffdf8;
   --red:#a8403d; --ink:#26314a; --muted:#4b576c; --line:#d9d5ca;
+  --soft:"Gowun Batang","Nanum Myeongjo",AppleMyungjo,"Noto Serif KR",serif;
   --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
   --nav-h:56px;
   --shadow:0 1px 1px rgba(44,62,102,.06),0 6px 18px -6px rgba(44,62,102,.22);
@@ -226,9 +231,14 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 @media (prefers-reduced-motion:reduce){.snow{display:none}}
 
 /* ---------- 주제 해설 ---------- */
-.essay h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:24px 0 8px;color:var(--navy)}
-.essay h3:first-child{margin-top:0}
-.essay p{margin:0 0 12px;text-align:justify}
+.essay{padding:30px 22px 24px}
+.essay h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 12px;padding-left:12px;border-left:4px solid var(--pink);line-height:1.4;color:var(--navy)}
+.essay h3:first-child,.essay details > div > h3:first-child{margin-top:0}
+.essay details > div{margin-top:22px}
+.essay p{margin:0 0 1.15em;font-family:var(--soft);font-size:17px;line-height:1.95;letter-spacing:-.01em;color:#2b3346;word-break:keep-all;overflow-wrap:break-word;text-align:left}
+.essay .eq{margin:4px 0 1.15em;padding:12px 16px;border-radius:6px;background:var(--sky-ll);font-family:var(--soft);font-size:16.5px;line-height:1.85;color:var(--navy);word-break:keep-all}
+.essay .eq cite{display:block;margin-top:4px;font-family:var(--sans);font-style:normal;font-size:13.5px;font-weight:700;color:var(--muted)}
+@media (min-width:720px){.essay{padding:44px 52px 34px}.essay p{font-size:17.5px;line-height:2}.essay h3{font-size:20px}}
 .essay details summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;
   font-weight:700;color:var(--navy);padding:0 16px;border-radius:999px;background:var(--sky-l);margin-top:4px}
 .essay details summary::-webkit-details-marker{display:none}
@@ -675,7 +685,9 @@ footer p{margin:0}
       <span class="tape t0" aria-hidden="true"></span>
       <h3>흩어지는 세상, 단절된 성도</h3>
       <p>오늘날 세상은 개인주의가 팽배해 있습니다. 함께 모이기보다 혼자이길 선호하며, 단절이 익숙한 세상입니다. 그렇다면 우리의 교회는 어떤가요? 안타깝게도 교회 역시 세상과 다르지 않습니다. 연합하기보다 개인의 신앙만 지키려는 모습이 보입니다. 서로 교제하기보다 각자의 삶으로 돌아가기에 바쁠 뿐입니다.</p>
-      <p>이렇게 단절된 모습은 주님이 원하시는 교회가 아닙니다. "모이기를 폐하는 어떤 사람들의 습관과 같이 하지 말고 오직 권하여 그 날이 가까움을 볼수록 더욱 그리하자(히브리서 10:25)" 각자의 신앙을 지키는 것만으로 벅차다며 연합하지 않는 모습은 참된 교회의 모습이 될 수 없습니다. 그렇다면 파편화된 이 현실 가운데 우리 SFC 운동원들은 무엇을 할 수 있을까요? 평소 중요하게 생각했지만 실천하지 않았던 교회 연합에 대해 다시 생각해봅시다.</p>
+      <p>이렇게 단절된 모습은 주님이 원하시는 교회가 아닙니다.</p>
+      <blockquote class="eq">“모이기를 폐하는 어떤 사람들의 습관과 같이 하지 말고 오직 권하여 그 날이 가까움을 볼수록 더욱 그리하자”<cite>히브리서 10:25</cite></blockquote>
+      <p>각자의 신앙을 지키는 것만으로 벅차다며 연합하지 않는 모습은 참된 교회의 모습이 될 수 없습니다. 그렇다면 파편화된 이 현실 가운데 우리 SFC 운동원들은 무엇을 할 수 있을까요? 평소 중요하게 생각했지만 실천하지 않았던 교회 연합에 대해 다시 생각해봅시다.</p>
       <details>
         <summary><span class="more">더 읽기</span><span class="less">접기</span></summary>
         <div>
