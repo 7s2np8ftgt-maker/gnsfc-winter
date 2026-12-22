@@ -282,6 +282,23 @@ html.intro .intro-hint{display:block;animation:inHint calc(4.2s * var(--intro-sp
 @media (max-width:519px){.prog .g3 .sp{padding:12px 4px 10px}.prog .g3 .sp img{width:64px;height:64px}.prog .g3 .sp .nm{font-size:15px}.prog .g3 .sp .org{font-size:12.5px}}
 .prog .sp{background:#fff;box-shadow:none;border:1px solid #ece8de}
 .prog .mini .card:last-child:nth-child(odd){grid-column:1/-1}
+.sl-yt{text-align:center;margin:4px 0 18px}
+.btn.yt{background:#e62117;border-color:#e62117;color:#fff;gap:8px}
+.sl-grid{display:grid;gap:12px}
+@media (min-width:720px){.sl-grid{grid-template-columns:1fr 1fr}}
+.sl-g:last-child:nth-child(odd){grid-column:1/-1}
+.sl-g{background:#fff;border:1px solid #ece8de;border-radius:10px;padding:14px 14px 10px}
+.sl-g h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:18px;font-weight:800;color:var(--navy)}
+.sl-g h3 .when{margin:0;font-size:12px}
+.sl-g ol{list-style:none;margin:0;padding:0}
+.sl-g li{position:relative;padding:7px 0 7px 22px;border-top:1px dashed rgba(44,62,102,.15);line-height:1.4}
+.sl-g li:first-child{border-top:0}
+.sl-g li::before{content:"♪";position:absolute;left:2px;top:7px;color:var(--pink);font-weight:800;filter:saturate(2.5) brightness(.85)}
+.sl-g li b{display:block;font-size:15.5px;font-weight:700;color:var(--ink);word-break:keep-all}
+.sl-g li b i{font-style:normal;color:var(--muted);font-weight:500;margin:0 2px}
+.sl-g li span{display:block;font-size:13px;color:var(--muted)}
+.sl-by{margin:14px 0 0;text-align:center}
+.sl-link{margin-left:auto;font-size:13.5px;font-weight:700;color:var(--navy)}
 .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mini .card{padding:16px 14px}
 .mini .card h3{font-size:18px}
@@ -565,6 +582,7 @@ footer p{margin:0}
     <li><a href="#join" class="hl"><span>입회</span></a></li>
     <li><a href="#timetable"><span>시간표</span></a></li>
     <li><a href="#program"><span>프로그램·강사</span></a></li>
+    <li><a href="#songs"><span>찬양</span></a></li>
     <li><a href="#guide"><span>생활안내</span></a></li>
     <li><a href="#map"><span>오시는 길</span></a></li>
     <li><a href="#pray"><span>기도제목</span></a></li>
@@ -742,7 +760,7 @@ footer p{margin:0}
           <p>『교회를 아는 지식』, 『기독교 윤리학』 등 저자</p>
         </div>
       </div>
-        <div class="praise"><span class="tag">찬양</span><b>브라가 찬양팀</b><span>경남 마창지부SFC 찬양팀</span></div>
+        <div class="praise"><span class="tag">찬양</span><b>브라가 찬양팀</b><span>경남 마창지부SFC 찬양팀</span><a class="sl-link" href="#songs">찬양 리스트 보기 →</a></div>
         <a class="back-tt" href="#timetable">시간표로 돌아가기</a>
       </article>
       <article class="card rv" id="p-lecture">
@@ -803,6 +821,27 @@ footer p{margin:0}
     </div>
   </div>
 </section>
+
+<!-- ================= 4-1. 찬양 리스트 ================= -->
+<section class="sec" id="songs" aria-labelledby="songs-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="strip" id="songs-h">찬양 리스트 ♪</h2></div>
+    <p class="prog-lead">대회 때 함께 부를 찬양이에요. 미리 듣고 와서 함께 찬양해요!</p>
+    <div class="card paper sl-card rv">
+      <span class="tape t2" aria-hidden="true"></span>
+      <div class="sl-yt"><a class="btn yt" href="https://www.youtube.com/playlist?list=PLQQXQUpNwLkc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#e62117" d="M9.7 15.1V8.9L15.5 12z"/></svg>유튜브 플레이리스트로 듣기<span class="sr-only"> (새 창)</span></a></div>
+      <div class="sl-grid">
+      <div class="sl-g rv"><h3><span class="when">1일차 오후</span>오프닝</h3><ol><li><b>내 아버지 집에는 기쁨이 넘쳐나네</b><span>팀룩워십</span></li><li><b>탕자의 고백</b><span>팀룩워십</span></li><li><b>나 주님을 모른다 하여도</b><span>팀룩워십</span></li><li><b>시편 8, 여호와 우리 주여</b><span>위클레시아</span></li></ol></div>
+      <div class="sl-g rv"><h3><span class="when">1일차 저녁</span>첫째 날 저녁경건회</h3><ol><li><b>그리스도 안에서</b><span>팀룩워십</span></li><li><b>깨끗케 해</b><span>마커스워십</span></li><li><b>나는 주만 높이리</b><span>마커스워십</span></li><li><b>비 준비하시니</b><span>마커스워십</span></li><li><b>아름다우신</b><span>WELOVE</span></li><li><b>내 구주 예수를 더욱 사랑<br><i>+</i> 내 영혼이 은총 입어</b><span>F.I.A.</span></li></ol></div>
+      <div class="sl-g rv"><h3><span class="when">2일차 저녁</span>둘째 날 저녁경건회</h3><ol><li><b>주와 함께 걸어가네<br><i>+</i> 주를 찾는 모든 자들이</b><span>팀룩워십 (G2A)</span></li><li><b>우리 주 안에서 노래하며</b><span>잔치공동체</span></li><li><b>주께 닿을 듯이</b><span>위클레시아</span></li><li><b>어둠을 찢으신 빛</b><span>WELOVE</span></li><li><b>함께 지어져 가네</b><span>팀룩워십</span></li><li><b>우리는 주의 백성이오니</b><span>마커스워십</span></li></ol></div>
+      <div class="sl-g rv"><h3><span class="when">3일차 저녁</span>셋째 날 저녁경건회</h3><ol><li><b>우린 기억해야 해</b><span>위클레시아</span></li><li><b>멈출 수 없네</b><span>잔치공동체</span></li><li><b>화해를 전하리</b><span>WELOVE</span></li><li><b>교회여 일어나라</b><span>한성교회</span></li><li><b>주의 자녀로 산다는 것은</b><span>GIFTED</span></li><li><b>우리가 믿는 소망을 굳게 잡고서</b><span>F.I.A.</span></li></ol></div>
+      <div class="sl-g rv"><h3><span class="when">4일차 오전</span>클로징</h3><ol><li><b>주의 사랑으로</b><span>제이어스</span></li><li><b>주님만 사랑하리<br><i>+</i> 나의 모습 나의 소유</b><span>WELOVE</span></li><li><b>화해, 화제</b><span>WELOVE</span></li></ol></div>
+      </div>
+      <p class="foot sl-by">찬양 인도 · 브라가 찬양팀</p>
+    </div>
+  </div>
+</section>
+
 
 
 <!-- ================= 7. 입회 안내 ================= -->
